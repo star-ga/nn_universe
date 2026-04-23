@@ -4,3 +4,10 @@ __pycache__/
 *.so
 *.pyc
 runtime/target/
+*.log
+.pytest_cache/
+.ruff_cache/
+# Keep generated results JSON in-tree (they *are* the deliverable), but ignore
+# purely-local working outputs
+/tmp/
+# local tool artifacts
