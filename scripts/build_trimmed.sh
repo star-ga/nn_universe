@@ -22,8 +22,9 @@
 #   MAX_MAIN_PAGES     default 9
 #   MAX_SUPP_PAGES     default 10
 #
-# Exits non-zero if page count exceeded, anonymisation leaks, or vendor-name
-# leaks detected. Run from anywhere; always returns to invoker's cwd.
+# Exits non-zero if page count exceeded, anonymisation leaks, or external-
+# vendor-name leaks detected. Run from anywhere; always returns to invoker's
+# cwd.
 
 set -euo pipefail
 
@@ -181,8 +182,8 @@ for kw in STARGA Nedovodin star.ga "github.com/star-ga" Nikolai ceo@star.ga; do
 done
 
 echo "=== External-vendor-name leak check ==="
-# OpenAI is allowed when used as the GPT-2 paper publisher citation; everything
-# else should be 0 in the body.
+# Citation-context publisher names (e.g. for the GPT-2 reference) are allowed;
+# every other vendor token should be 0 in the body.
 for kw in ${VENDOR_KEYWORDS:-}; do
   m=$(pdftotext paper_main_v11_3.pdf - 2>/dev/null | grep -c -i "$kw" || true)
   s=$(pdftotext paper_supp_v11_3.pdf - 2>/dev/null | grep -c -i "$kw" || true)
