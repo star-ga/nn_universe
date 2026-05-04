@@ -1,6 +1,5 @@
 # V1.1 — NTK Gap Closure Note
 
-**Anonymous, Inc. — Research Document (Supplement to V1.1)**
 **Phase:** Tier-1 item 3
 **Companion:** `docs/v1_1_ntk_continuum_limit.md`
 
