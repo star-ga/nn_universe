@@ -33,7 +33,7 @@ NEXT SUBMISSION-WORK  →  V12 cluster follow-up (camera-ready / journal track)
 | Reproducibility | `docs/neurips_reproducibility_checklist.md` | filled |
 | Pre-registration v2 | `docs/preregistration_v2.md` | σ_min + α-drift |
 | Pre-registration v3 | `docs/preregistration_v3.md` | V12 items 1–5 locked |
-| Anonymity | `bcdde96` commit | passes |
+| Anonymity | `bcdde96` commit | passes **in the local tree only** |
 
 Pre-submission rigor review complete. Honest-weak-accept territory; gaps that require new compute (not text edits) are enumerated in Stage 1 and pre-registered.
 
