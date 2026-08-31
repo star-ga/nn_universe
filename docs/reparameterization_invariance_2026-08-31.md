@@ -84,25 +84,51 @@ layers into one array, a rescale that concentrates gradient mass in one layer
 inflates `T1/T3` and one that flattens it deflates it — with the represented
 function untouched.
 
-Minimal decisive form: 5-layer MLP, `c ∈ {0.1, 1, 10}`, recompute diag `T1/T3`,
-Gini, top-1% mass, plus rank-truncated spectral ratios; 5 seeds. Roughly 150
-lines reusing `diag_vs_spectrum.py:57-74,142` (full FIM + eigvalsh, ~1 s/seed on
-CPU) and `v10_baselines/init_family_ablation.py:66-80` (`fim_diagonal`). No
-checkpoints needed — every synthetic substrate is generated from seed in-script.
-Estimated 4–6 hours, pure CPU.
+The transformation must include the bias. `init_family_ablation.py:41-57`
+initializes `L.bias` on every layer, so the exact function-preserving gauge is:
+
+```
+W_l     → c · W_l
+b_l     → c · b_l          # required — omitting it is NOT function-preserving
+W_{l+1} → W_{l+1} / c
+```
+
+**Use powers of two for `c`** — `{1/4, 1/2, 2, 4}`, not `{0.1, 10}`. Binary
+scaling is exact in binary floating point, so the transformation introduces no
+rounding of its own and "same function, different parameterization" cannot be
+disputed as a numerical artifact. With `c = 0.1` a skeptic can argue the moved
+statistic reflects accumulated rounding rather than gauge dependence.
+
+**Gate the comparison on output equality.** Assert `max|y_before - y_after|`
+is at or near machine epsilon *first*; only then compare Fisher statistics. A
+reparameterization that silently changed the function would produce a moved
+statistic for the wrong reason — and would look exactly like a positive result.
+
+Minimal decisive form: 5-layer MLP, `c ∈ {1/4, 1/2, 2, 4}`, recompute diag
+`T1/T3`, Gini, top-1% mass, plus rank-truncated spectral ratios; 5 seeds.
+Roughly 150 lines reusing `diag_vs_spectrum.py:57-74,142` (full FIM + eigvalsh,
+~1 s/seed on CPU) and `v10_baselines/init_family_ablation.py:66-80`
+(`fim_diagonal`). No checkpoints needed — every synthetic substrate is generated
+from seed in-script. Estimated 4–6 hours, pure CPU.
 
 **Preregister the verdict before running,** per `docs/preregistration_v3.md`
-convention:
+convention. Note the two outcomes are **not symmetric in strength**:
 
-- If the deep/non-deep separation **survives** under exact function-preserving
-  reparameterization → the claim strengthens materially, from a
-  coordinate-observable to an intrinsic one.
-- If it **does not** → the claim narrows to "under the standard
-  parameterization," which is defensible and publishable but must be stated.
-  §5.3 makes no such qualification today.
+- If the separation **does not survive** → decisive against the current broad
+  wording. The claim narrows to "under the standard parameterization," which is
+  defensible and publishable but must be stated. §5.3 makes no such
+  qualification today.
+- If it **survives** → the claim survives *this specific preregistered
+  function-preserving ReLU gauge transformation, on the tested models*. That is
+  strong evidence and worth reporting as such. It is **not** a demonstration of
+  intrinsic or general Fisher–Rao coordinate invariance: positive layer
+  rescaling is one subgroup of the reparameterization group, and passing one
+  falsifier does not establish invariance under the rest (neuron permutation,
+  general invertible maps, BatchNorm γ/W redundancy). Do not upgrade a passed
+  falsifier into a theorem.
 
 Either outcome is worth having, which is what makes this a falsifier rather
-than a defense.
+than a defense — but only the failure branch is decisive.
 
 ## Scope limits
 
