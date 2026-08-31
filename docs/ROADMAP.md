@@ -102,6 +102,7 @@ If rejected:
 |---|---|---|
 | Formal Hanin–Nica extension theorem to attention/SSM/residual (V12 item 7) | Theorist collaborator post-acceptance (Hanin / Pennington) | Separate paper, ~6 months |
 | Multiplicative-chaos framing of the depth cascade | Reading item; feeds the row above | Unscheduled |
+| Reparameterization invariance of the tier hierarchy — see [docs/reparameterization_invariance_2026-08-31.md](reparameterization_invariance_2026-08-31.md) | Open falsifier; ~4-6 h CPU for the decisive toy case | Unscheduled |
 | 4D + Lorentz-signature spacetime emergence | Parent framework, open theoretical question | Indefinite |
 | Real α-drift on UVES + HIRES + SDSS DR18 | Already in `docs/preregistration_v2.md` §2.C | Separate cosmology paper |
 
