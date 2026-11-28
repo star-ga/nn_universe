@@ -1,0 +1,983 @@
+{
+  "sources": {
+    "experiments/v4_0_uniqueness/v4_learning_baselines_results.json": "a85ba583ec80aec6bc5cc2f85136117cd498fbe04e0eec03dfb4c434b316dc12",
+    "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json": "c9cf25c5dccc2b170ceb691518545f9df447a89d57319da47be711a44633ab2e",
+    "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json": "440b0b8dde33f19eb8978683acec9ce07fa42b57d524adc6e21033d9f070a3fe",
+    "experiments/v5_0_lattice_qcd/v5_0_lattice_u1_results.json": "4e4a3da4f4ef0fea5b9bc458e1337424afcf361e3e8054622e7c75cef4e6ee14",
+    "experiments/v7_0_lattice_su2/v7_0_lattice_su2_results.json": "34c20dbf56bda89956f0b8b6702a11e443e5a3f7a3068fe767de0e77e322c115"
+  },
+  "rows": [
+    {
+      "family": "linear_regression",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/linear_regression/per_seed/0/tier_ratio",
+      "stored_ratio": 1.1133958212203272,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "linear_regression",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/linear_regression/per_seed/1/tier_ratio",
+      "stored_ratio": 1.088650590136889,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "linear_regression",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/linear_regression/per_seed/2/tier_ratio",
+      "stored_ratio": 1.1380144284367948,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "linear_regression",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/linear_regression/per_seed/3/tier_ratio",
+      "stored_ratio": 1.0983537026808525,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "linear_regression",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/linear_regression/per_seed/4/tier_ratio",
+      "stored_ratio": 1.0820291799214103,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "logistic_regression",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/logistic_regression/per_seed/0/tier_ratio",
+      "stored_ratio": 2.990986140491902,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "logistic_regression",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/logistic_regression/per_seed/1/tier_ratio",
+      "stored_ratio": 3.149078772482843,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "logistic_regression",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/logistic_regression/per_seed/2/tier_ratio",
+      "stored_ratio": 3.344418276093313,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "logistic_regression",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/logistic_regression/per_seed/3/tier_ratio",
+      "stored_ratio": 2.7370191085690183,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "logistic_regression",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/logistic_regression/per_seed/4/tier_ratio",
+      "stored_ratio": 3.467557602376572,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "kernel_ridge",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/kernel_ridge/per_seed/0/tier_ratio",
+      "stored_ratio": 1.4060107097703505,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "kernel_ridge",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/kernel_ridge/per_seed/1/tier_ratio",
+      "stored_ratio": 1.4233023210945295,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "kernel_ridge",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/kernel_ridge/per_seed/2/tier_ratio",
+      "stored_ratio": 1.414366412996695,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "kernel_ridge",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/kernel_ridge/per_seed/3/tier_ratio",
+      "stored_ratio": 1.4348313145057057,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "kernel_ridge",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/kernel_ridge/per_seed/4/tier_ratio",
+      "stored_ratio": 1.4292602519599136,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "gaussian_process",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/gaussian_process/per_seed/0/tier_ratio",
+      "stored_ratio": 1.9252831331347862,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "gaussian_process",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/gaussian_process/per_seed/1/tier_ratio",
+      "stored_ratio": 1.9709818486859556,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "gaussian_process",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/gaussian_process/per_seed/2/tier_ratio",
+      "stored_ratio": 1.9465241634387678,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "gaussian_process",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/gaussian_process/per_seed/3/tier_ratio",
+      "stored_ratio": 2.0020078225201523,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "gaussian_process",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_learning_baselines_results.json",
+      "pointer": "/baselines/gaussian_process/per_seed/4/tier_ratio",
+      "stored_ratio": 1.9874087838030845,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/0/tier_ratio",
+      "stored_ratio": 78.72068619509905,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/1/tier_ratio",
+      "stored_ratio": 75.49828164961727,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/2/tier_ratio",
+      "stored_ratio": 84.60409311539547,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/3/tier_ratio",
+      "stored_ratio": 85.98255081350273,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/4/tier_ratio",
+      "stored_ratio": 77.63175556230718,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "random_matrix",
+      "group": "control",
+      "seed": 5,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/random_matrix/per_seed/5/tier_ratio",
+      "stored_ratio": 82.31391796180932,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/0/tier_ratio",
+      "stored_ratio": 2.9015336649915913,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/1/tier_ratio",
+      "stored_ratio": 2.1759040682239834,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/2/tier_ratio",
+      "stored_ratio": 2.461262130967482,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/3/tier_ratio",
+      "stored_ratio": 2.655120541619547,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/4/tier_ratio",
+      "stored_ratio": 2.781570567706862,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "ising_chain",
+      "group": "control",
+      "seed": 5,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/ising_chain/per_seed/5/tier_ratio",
+      "stored_ratio": 2.3650171267324556,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/0/tier_ratio",
+      "stored_ratio": 3.336572101418565,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/1/tier_ratio",
+      "stored_ratio": 4.786637676121555,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/2/tier_ratio",
+      "stored_ratio": 3.6265900003268037,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/3/tier_ratio",
+      "stored_ratio": 5.369606979543914,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/4/tier_ratio",
+      "stored_ratio": 2.7799391069642394,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "harmonic_chain",
+      "group": "control",
+      "seed": 5,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/harmonic_chain/per_seed/5/tier_ratio",
+      "stored_ratio": 2.397238899614957,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/0/tier_ratio",
+      "stored_ratio": 24644.919765557846,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/1/tier_ratio",
+      "stored_ratio": 302332305.09181756,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/2/tier_ratio",
+      "stored_ratio": 1959252.3168286278,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/3/tier_ratio",
+      "stored_ratio": 791.5457586522263,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/4/tier_ratio",
+      "stored_ratio": 4273.155592984048,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "boolean_circuit",
+      "group": "deep",
+      "seed": 5,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/boolean_circuit/per_seed/5/tier_ratio",
+      "stored_ratio": 9691.212263591919,
+      "protocol_check": "positive_over_zero"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/0/tier_ratio",
+      "stored_ratio": 3.4163591574808567,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/1/tier_ratio",
+      "stored_ratio": 3.451936618166417,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/2/tier_ratio",
+      "stored_ratio": 3.110665839375638,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/3/tier_ratio",
+      "stored_ratio": 4.157411125623398,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/4/tier_ratio",
+      "stored_ratio": 5.4416279494164055,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "cellular_automaton",
+      "group": "control",
+      "seed": 5,
+      "source": "experiments/v4_0_uniqueness/v4_0_uniqueness_results.json",
+      "pointer": "/baselines/cellular_automaton/per_seed/5/tier_ratio",
+      "stored_ratio": 3.467272469523774,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/trained/per_seed/0",
+      "stored_ratio": 1639.353416045001,
+      "state": "trained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/trained/per_seed/1",
+      "stored_ratio": 1226.4838305820106,
+      "state": "trained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/trained/per_seed/2",
+      "stored_ratio": 1308.9796180265298,
+      "state": "trained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/trained/per_seed/3",
+      "stored_ratio": 577.6440348629432,
+      "state": "trained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/trained/per_seed/4",
+      "stored_ratio": 652.7548810961987,
+      "state": "trained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/untrained/per_seed/0",
+      "stored_ratio": 14870.909652773367,
+      "state": "untrained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/untrained/per_seed/1",
+      "stored_ratio": 8029.8545108732105,
+      "state": "untrained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/untrained/per_seed/2",
+      "stored_ratio": 15016.990166799465,
+      "state": "untrained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/untrained/per_seed/3",
+      "stored_ratio": 6040.48338723398,
+      "state": "untrained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/0/untrained/per_seed/4",
+      "stored_ratio": 6969.946543096975,
+      "state": "untrained",
+      "width": 32,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/trained/per_seed/0",
+      "stored_ratio": 88.81481238788733,
+      "state": "trained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/trained/per_seed/1",
+      "stored_ratio": 293.8012848531335,
+      "state": "trained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/trained/per_seed/2",
+      "stored_ratio": 301.12294698290157,
+      "state": "trained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/trained/per_seed/3",
+      "stored_ratio": 166.18656418764579,
+      "state": "trained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/trained/per_seed/4",
+      "stored_ratio": 202.94441818780896,
+      "state": "trained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/untrained/per_seed/0",
+      "stored_ratio": 4238.6703842091465,
+      "state": "untrained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/untrained/per_seed/1",
+      "stored_ratio": 6217.397991699707,
+      "state": "untrained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/untrained/per_seed/2",
+      "stored_ratio": 7268.143633966219,
+      "state": "untrained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/untrained/per_seed/3",
+      "stored_ratio": 3655.8872602260694,
+      "state": "untrained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/1/untrained/per_seed/4",
+      "stored_ratio": 4033.108554864387,
+      "state": "untrained",
+      "width": 64,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/trained/per_seed/0",
+      "stored_ratio": 189.66163810389043,
+      "state": "trained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/trained/per_seed/1",
+      "stored_ratio": 186.29085752411538,
+      "state": "trained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/trained/per_seed/2",
+      "stored_ratio": 166.25236041871736,
+      "state": "trained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/trained/per_seed/3",
+      "stored_ratio": 230.65291855131383,
+      "state": "trained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/trained/per_seed/4",
+      "stored_ratio": 203.33258593774002,
+      "state": "trained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/untrained/per_seed/0",
+      "stored_ratio": 2535.4449127290613,
+      "state": "untrained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/untrained/per_seed/1",
+      "stored_ratio": 2562.824143691074,
+      "state": "untrained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/untrained/per_seed/2",
+      "stored_ratio": 3107.612312628108,
+      "state": "untrained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/untrained/per_seed/3",
+      "stored_ratio": 2897.0715318401917,
+      "state": "untrained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/2/untrained/per_seed/4",
+      "stored_ratio": 3466.6420854829257,
+      "state": "untrained",
+      "width": 128,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/trained/per_seed/0",
+      "stored_ratio": 296.7106311837585,
+      "state": "trained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/trained/per_seed/1",
+      "stored_ratio": 336.2430739670292,
+      "state": "trained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/trained/per_seed/2",
+      "stored_ratio": 334.8980673377898,
+      "state": "trained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/trained/per_seed/3",
+      "stored_ratio": 480.9572601647644,
+      "state": "trained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/trained/per_seed/4",
+      "stored_ratio": 298.8258585673361,
+      "state": "trained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 0,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/untrained/per_seed/0",
+      "stored_ratio": 1389.6369399784671,
+      "state": "untrained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 1,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/untrained/per_seed/1",
+      "stored_ratio": 1439.9918207547348,
+      "state": "untrained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 2,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/untrained/per_seed/2",
+      "stored_ratio": 1351.2285101371808,
+      "state": "untrained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 3,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/untrained/per_seed/3",
+      "stored_ratio": 1927.1252358251402,
+      "state": "untrained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "mlp",
+      "group": "deep",
+      "seed": 4,
+      "source": "experiments/v4_0_uniqueness/v4_0_trained_vs_untrained.json",
+      "pointer": "/results/3/untrained/per_seed/4",
+      "stored_ratio": 1391.13399017585,
+      "state": "untrained",
+      "width": 256,
+      "protocol_check": "tier_means_unavailable"
+    },
+    {
+      "family": "u1_lattice",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v5_0_lattice_qcd/v5_0_lattice_u1_results.json",
+      "pointer": "/results/0/fim_tier1_tier3",
+      "stored_ratio": 1.6194811548462125,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "u1_lattice",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v5_0_lattice_qcd/v5_0_lattice_u1_results.json",
+      "pointer": "/results/1/fim_tier1_tier3",
+      "stored_ratio": 1.6116822872391532,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "u1_lattice",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v5_0_lattice_qcd/v5_0_lattice_u1_results.json",
+      "pointer": "/results/2/fim_tier1_tier3",
+      "stored_ratio": 1.6177798756215815,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "su2_lattice",
+      "group": "control",
+      "seed": 0,
+      "source": "experiments/v7_0_lattice_su2/v7_0_lattice_su2_results.json",
+      "pointer": "/results/0/fim_tier1_tier3",
+      "stored_ratio": 4.959332483456408,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "su2_lattice",
+      "group": "control",
+      "seed": 1,
+      "source": "experiments/v7_0_lattice_su2/v7_0_lattice_su2_results.json",
+      "pointer": "/results/1/fim_tier1_tier3",
+      "stored_ratio": 4.909637369444695,
+      "protocol_check": "means_consistent"
+    },
+    {
+      "family": "su2_lattice",
+      "group": "control",
+      "seed": 2,
+      "source": "experiments/v7_0_lattice_su2/v7_0_lattice_su2_results.json",
+      "pointer": "/results/2/fim_tier1_tier3",
+      "stored_ratio": 4.673954905608078,
+      "protocol_check": "means_consistent"
+    }
+  ],
+  "deep_n": 46,
+  "control_n": 50,
+  "U": 2300.0,
+  "auc": 1.0,
+  "deep_min": 88.81481238788733,
+  "control_max": 85.98255081350273,
+  "thresholds": {
+    "10": {
+      "deep_above": 46,
+      "control_above": 6
+    },
+    "30": {
+      "deep_above": 46,
+      "control_above": 6
+    },
+    "100": {
+      "deep_above": 45,
+      "control_above": 0
+    },
+    "300": {
+      "deep_above": 35,
+      "control_above": 0
+    },
+    "1000": {
+      "deep_above": 28,
+      "control_above": 0
+    }
+  }
+}

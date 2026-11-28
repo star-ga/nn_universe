@@ -1,0 +1,34 @@
+{
+  "scope": "mathematical_reference_controls_only",
+  "variance": [
+    0.01,
+    1.0,
+    4.0,
+    16.0,
+    64.0,
+    256.0
+  ],
+  "log_tier": [
+    0.34502119569944867,
+    3.3710076959841713,
+    6.706562518455605,
+    14.223879710501661,
+    38.92546015835346,
+    135.60741907918788
+  ],
+  "small_variance_slope": 3.4630854550066204,
+  "large_variance_ratio": 0.5000117387178177,
+  "mixture_log_ratios": [
+    3.371007695984173,
+    11.987877060673366,
+    31.987867120421157
+  ],
+  "checks": {
+    "reference_values": true,
+    "small_variance": true,
+    "large_variance": true,
+    "mixture_counterexample": true,
+    "coordinate_counterexample": true,
+    "generalized_spectrum": true
+  }
+}

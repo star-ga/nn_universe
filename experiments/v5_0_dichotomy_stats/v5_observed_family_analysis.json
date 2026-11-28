@@ -1,0 +1,92 @@
+{
+  "family_median_logs": {
+    "linear_regression": 0.09381242480257307,
+    "logistic_regression": 1.147109956884721,
+    "kernel_ridge": 0.3529797498768756,
+    "gaussian_process": 0.678531818937897,
+    "random_matrix": 4.388223087768788,
+    "ising_chain": 0.9385821675727,
+    "harmonic_chain": 1.2466183879723363,
+    "boolean_circuit": 9.645650432594302,
+    "cellular_automaton": 1.2411518325934447,
+    "mlp": 7.222783631441585,
+    "u1_lattice": 0.48105476217558923,
+    "su2_lattice": 1.5912000835687314
+  },
+  "deep_families": [
+    "boolean_circuit",
+    "mlp"
+  ],
+  "family_permutation_assignments": 66,
+  "family_U": 20.0,
+  "conditional_one_sided_tail": 0.015151515151515152,
+  "conditional_assumption": "Family labels exchangeable; selected systems are not a random sample.",
+  "balanced_accuracy_seed_block_percentile_95": [
+    0.98125,
+    1.0
+  ],
+  "interval_scope": "Fixed families, independent seed blocks within family; excludes between-family uncertainty.",
+  "leave_one_family_out": {
+    "linear_regression": {
+      "cutoff": 87.38720798339557,
+      "n": 5,
+      "correct": 5
+    },
+    "logistic_regression": {
+      "cutoff": 87.38720798339557,
+      "n": 5,
+      "correct": 5
+    },
+    "kernel_ridge": {
+      "cutoff": 87.38720798339557,
+      "n": 5,
+      "correct": 5
+    },
+    "gaussian_process": {
+      "cutoff": 87.38720798339557,
+      "n": 5,
+      "correct": 5
+    },
+    "random_matrix": {
+      "cutoff": 21.984020683489682,
+      "n": 6,
+      "correct": 0
+    },
+    "ising_chain": {
+      "cutoff": 87.38720798339557,
+      "n": 6,
+      "correct": 6
+    },
+    "harmonic_chain": {
+      "cutoff": 87.38720798339557,
+      "n": 6,
+      "correct": 6
+    },
+    "boolean_circuit": {
+      "cutoff": 87.38720798339557,
+      "n": 6,
+      "correct": 6
+    },
+    "cellular_automaton": {
+      "cutoff": 87.38720798339557,
+      "n": 6,
+      "correct": 6
+    },
+    "mlp": {
+      "cutoff": 260.88143554980604,
+      "n": 40,
+      "correct": 32
+    },
+    "u1_lattice": {
+      "cutoff": 87.38720798339557,
+      "n": 3,
+      "correct": 3
+    },
+    "su2_lattice": {
+      "cutoff": 87.38720798339557,
+      "n": 3,
+      "correct": 3
+    }
+  },
+  "prospective": false
+}
