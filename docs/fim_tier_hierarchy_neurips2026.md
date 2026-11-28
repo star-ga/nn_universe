@@ -4,7 +4,9 @@
 during the double-blind review phase. After acceptance, restore the
 de-anonymized author block per the camera-ready procedure. -->
 
-**Submission under double-blind review (V11.8 revision, 2026-05-13)**
+**Research draft — correction revision, 2026-11-28. Not submitted to arXiv.**
+
+> **Correction gate:** Appendix B supersedes prior mechanism interpretations. The large-depth square-root theorem and unrestricted pooling bound are withdrawn. Historical fit tables and experimental records are retained, not independently reverified. All remaining descriptions implying universal scaling, coordinate invariance, or a necessary physical signature are provisional and must be reconciled before publication. See `UNIVERSE_RESEARCH_MASTER_PLAN_2026-11-28.md` and `CLI_RESEARCH_EXECUTION_SPEC.md`.
 
 ---
 
@@ -12,7 +14,7 @@ de-anonymized author block per the camera-ready procedure. -->
 
 **Empirical dichotomy.** We test the three-tier Fisher Information Matrix (FIM) diagonal hierarchy — first observed in a 296k-parameter self-prediction baseline (Anonymous, 2026) — across **12 parameterised substrate classes** (separately counting MLP / CNN / ViT, plus four shallow learners, plus boolean circuits, plus U(1) and SU(2) lattice gauge fields, plus Ising / harmonic / cellular-automaton dynamical controls, plus a random-matrix ensemble) spanning 13 widths ($1.9 \times 10^3 \le N \le 6.1 \times 10^9$), 4 tasks (self-prediction, toric-code decoding, symbolic regression, supervised vision classification), and 4 architecture families (MLP, CNN, ViT, transformer). The $T_1/T_3$ tier ratio separates into two groups with complete rank separation: bootstrap 95 % CIs are entirely above $100$ for every deep layered sequential system (trained NN, untrained NN, random boolean circuits) and entirely below $100$ for every non-deep system (four shallow learners with CI upper bounds below $6$; two lattice gauge theories, three dynamical systems, one random-matrix ensemble, all with CI upper bounds below $84$). A one-sided Mann–Whitney $U$ test on per-seed $\log T_1/T_3$ values gives $p = 1.7 \times 10^{-17}$ with rank-biserial $r = 1.000$ ($n_{\text{deep}} = 46$, $n_{\text{rest}} = 50$).
 
-**Mechanism.** The dichotomy is quantitatively predicted by Hanin & Nica (Comm. Math. Phys. 376, 287–322, 2020): the log of the squared gradient norm of a deep random network is asymptotically Gaussian with variance $\sigma^2 L$ linear in depth. Log-normal quantile analysis of the resulting $F_{ii}$ distribution yields $\log(T_1/T_3) \propto \sqrt{L}$. We confirm both predictions empirically: a 7-depth × 5-seed sweep on untrained ReLU MLPs gives $\mathrm{Var}[\log F_{ii}] \propto L$ at $R^2 = 0.906$ and $\log(T_1/T_3) \propto \sqrt{L}$ at $R^2 = 0.983$; a width sweep confirms the theorem's width-independence prediction. A 5-depth × 3-seed sweep on *strictly layered random boolean circuits* (no neurons, no real weights, no gradients) gives the same scaling: $\mathrm{Var}[\log F] \propto L$ at $R^2 = 0.961$ and $\log(T_1/T_3) \propto \sqrt{L}$ at $R^2 = 0.980$. The universality class is therefore **deep layered sequential composition** as a computational primitive, confirmed substrate-independently.
+**Mechanism (conditional model).** Random-matrix products motivate an investigation of log-normal parameter sensitivities. The exact log-normal tier ratio has a small-variance square-root regime and a large-variance linear-in-variance regime (Appendix B). Existing finite-range square-root fits are reported empirical descriptions, not an asymptotic theorem for Fisher information. The parameter-level bridge and comparative model fits remain open.
 
 **Real-data and production-scale verification.** A ResNet-18 (11.2 M parameters) trained 10 epochs on CIFAR-10 to 81.4 % test accuracy gives $T_1/T_3 = 778$ (deep-sequential band, $\gg 100$). At production scale we measure ResNet-50 V1+V2 (76.13 / 80.86 % ImageNet), ViT-L/16 (304 M parameters, $T_1/T_3 = 6.93 \times 10^{3}$), GPT-2-medium 5-seed multi-seed ($\log_{10}(T_1/T_3) = 4.83 \pm 0.003$), GPT-2-large (774 M), and Pythia-1.4B (first billion-parameter LM data point, $T_1/T_3 = 4.25 \times 10^{3}$); the V11.3 production sweep further covers an Imagenette ViT-B/16 from-scratch trajectory (10-epoch, third distinct trajectory pattern) and an ImageNet-1K ResNet-50 90-epoch from-scratch trajectory at canonical NeurIPS-era scale. Every measured trained checkpoint sits firmly in the deep-sequential band at $\geq 11 \times$ the 100 threshold, and the dichotomy magnitude is confirmed on every real benchmark beyond synthetic Gaussian self-prediction.
 
@@ -28,7 +30,7 @@ de-anonymized author block per the camera-ready procedure. -->
 >
 > **One observation.** Across 12 different kinds of computational systems — neural nets of every size, boolean circuits, lattice gauge fields, dynamical systems, random matrices — only systems built by stacking many simple layers in sequence show this importance hierarchy. The top 1 % of parameters concentrate $10^2$–$10^7$× more Fisher information than the bottom 50 %. Shallow learners, lattices, and dynamical systems do not. The two groups separate cleanly with $p = 1.7 \times 10^{-17}$ and zero rank overlap.
 >
-> **One mechanism.** A 2020 theorem (Hanin–Nica) on products of random matrices predicts log-normal Fisher information with depth-linear variance. Our Theorem 1 converts that into a closed-form $\sqrt{L}$ scaling for the tier ratio. We measure that scaling and confirm it at $R^2 = 0.98$.
+> **One mechanism hypothesis.** Random Jacobian products motivate finite-depth scaling tests. The exact log-normal identity has two regimes; the existing square-root fit is empirical and does not prove asymptotic scaling.
 >
 > **One scope.** The mechanism applies to ResNets, vanilla transformers, MLPs, and boolean circuits, but is *attenuated* in attention-with-tied-embeddings (small GPT) and Mamba SSMs with selective gating, and is *absent* in time-unrolled RNN/LSTM. The regularity holds for layer-stack depth on the tested panel, not for arbitrary sequential composition.
 
@@ -38,10 +40,10 @@ de-anonymized author block per the camera-ready procedure. -->
 
 | # | Claim | Status | Backing |
 |---|---|---|---|
-| 1 | Theorem 1: $\log T(\alpha,\beta) = \sqrt{v}(\bar z_\alpha^+ - \bar z_\beta^-) + o(1)$ for any log-normal $F$ | **Proved** | Appendix B (Theorem 1' exact closed form via truncated-Gaussian MGF) |
+| 1 | Exact log-normal conditional-mean ratio and two variance regimes | Mathematical derivation (independent review pending) | Corrected Appendix B |
 | 2 | Hanin–Nica log-normal accumulation in deep ReLU MLPs at infinite width | **Proved** (cited from Hanin & Nica 2020) | external theorem; conditions: i.i.d. Gaussian weights, ReLU, $n, L \to \infty$ |
-| 3 | Proposition 2: pooling-error bound for layer-stratified log-normal mixtures, $L \geq 4$ | **Proved** + numerically verified | Appendix B; `experiments/v6_0_mechanism/v6_0c_pooling_error_bound_results.json` |
-| 4 | $\log(T_1/T_3) \propto \sqrt{L}$ scaling in untrained ReLU MLPs ($R^2 = 0.98$) | **Empirically supported** within Hanin–Nica scope | V6.0 sweep; matches Theorem 1 + Hanin–Nica prediction within finite-width corrections |
+| 3 | Unrestricted pooling-error bound | **Withdrawn** | Counterexample in Appendix B; historical numerical checks retained |
+| 4 | Finite-range square-root depth fit in untrained ReLU MLPs | Reported empirical fit | V6.0; asymptotic interpretation open |
 | 5 | Same $\sqrt{L}$ scaling in trained MLPs, boolean circuits, vanilla transformers, binary tensor networks, BatchNorm ResNets ($R^2 \geq 0.94$) | **Empirically supported, theorem assumptions only partially hold** | V6.x + V8.0 + V9 — explicit empirical extension |
 | 6 | Empirical dichotomy at threshold $T_1/T_3 = 100$ across the V2 12-substrate panel ($p = 1.7 \times 10^{-17}$, $r = 1.000$, ROC AUC = 1.0) | **Empirically supported, panel-bounded** | §4.5 + V5.1 + V5.2; the proposition (§4.5 Definition + Proposition 1) is *explicitly* qualified to the V2 panel |
 | 7 | Production-scale checkpoints (ResNet-50 V1+V2, ViT-L/16, GPT-2-medium 5-seed multi-seed, GPT-2-large, Pythia-1.4B, ViT-B/16-trajectory-from-scratch, ImageNet-1K ResNet-50 90-epoch from-scratch) sit firmly in the deep-sequential band on every measured trained checkpoint | **Empirically supported, multi-seed CIs where seed cost permitted** | V9.5–V9.8, V11.3 + multi-seed JSONs |
@@ -87,7 +89,7 @@ We make six concrete contributions, none of which (to our knowledge) appear in p
 
 1. **A new universality class with $p = 1.7 \times 10^{-17}$.** Prior work characterised heavy-tailed FIM spectra in MLPs (Karakida–Akaho–Amari, AISTATS 2019) and three-level outlier structure in deepnet Hessians (Papyan, ICML 2019), both restricted to neural networks. We show empirically that the same diagonal hierarchy is a property of *layered recursive composition* as a computational primitive — present in boolean circuits ($T_1/T_3 \sim 10^7$, no learning, no gradients, no real-valued weights), balanced binary tensor networks, BatchNorm ResNets, vanilla transformers, and trained / untrained MLPs; absent from shallow parameterised learners that *do* learn and generalise ($T_1/T_3 \le 5$), lattice gauge fields, dynamical systems, and matrix ensembles ($T_1/T_3 \le 80$). The 12-substrate panel achieves *complete rank separation* with $p = 1.7 \times 10^{-17}$, $r = 1.000$, ROC AUC $= 1.0$ (one-sided Mann–Whitney $U$, $n_{\text{deep}} = 46$, $n_{\text{rest}} = 50$, $B = 10\,000$ bootstrap, leave-one-substrate-class-out preserves $p < 5.8 \times 10^{-13}$). The substrate-class itself is the load-bearing novelty.
 
-2. **A formal log-normal-quantile-to-tier-ratio identity (Theorem 1 / 1', §4.6 + Appendix B).** We prove that for any log-normal $F \sim e^{\mathcal{N}(m, v)}$, the partitioned tier ratio $T(\alpha, \beta) = \mathbb{E}[F \mid F > q_\alpha] / \mathbb{E}[F \mid F < q_\beta]$ satisfies $\log T(\alpha, \beta) = \sqrt{v} \cdot (\bar z_\alpha^+ - \bar z_\beta^-) + o(1)$, with **Theorem 1' giving the exact closed form via truncated-Gaussian moment generating functions** (no $o(1)$). **The identity is general**: it applies to any log-normal observable and turns any depth-linear-variance result (such as Hanin–Nica 2020 on products of random Jacobians) into a $\sqrt{L}$ tier-ratio prediction with an explicit prefactor and partition-form independence. **Corollary 1** specialises to FIM and gives $\log(T_1/T_3) = c \sigma \sqrt{L} + o(\sqrt{L})$ with $c \approx 4.90$. To our knowledge, this is the first deployment of conditional-quantile algebra as a load-bearing bridge between random-matrix log-normal limits and tier-style universality claims.
+2. **Exact log-normal tier-ratio identity and its regime limits.** Appendix B derives the finite-variance ratio, its small-variance expansion and large-variance asymptotic. The bridge to parameter-level Fisher information is a hypothesis, not an established corollary of Hanin–Nica.
 
 3. **A pre-registered dynamical-isometry falsifier, confirmed.** Identity-perturbation initialisation drops $T_1/T_3$ to $\approx 42$ (below the 100 threshold) while orthogonal init only partially reduces it ($\approx 281$). This is a *registered* falsifier: the prediction was committed to the protocol *before* the experiment, and the data confirmed it. Pre-registered falsifiers are rare in deep-learning theory; this is the only one we are aware of that makes a quantitative prediction about an FIM-diagonal observable.
 
@@ -330,14 +332,7 @@ The identity-perturbation init drops $T_1/T_3$ below the 100 threshold by $\appr
 
 ### 4.6 Mechanism — log-normal Jacobian product (V6.0)
 
-The dichotomy of §4.5 is quantitatively explained by a published random-matrix-theory theorem:
-
-> **Theorem (Hanin & Nica 2020, Comm. Math. Phys. 376, 287–322).** For a depth-$L$ fully-connected ReLU network with i.i.d. Gaussian weights and width $n$, as $L, n \to \infty$ the log of the squared gradient norm $\log \|\partial \mathcal{L}/\partial x\|^2$ converges in distribution to a Gaussian with mean $\mu L$ and variance $\sigma^2 L$, where $\mu, \sigma$ depend only on the nonlinearity and weight ensemble.
-
-Applied to the FIM diagonal of a parameter $\theta_i$ in layer $\ell$, the downstream Jacobian chain has length $L - \ell$; so $\log F_{ii}$ is approximately Gaussian with variance $2\sigma^2 (L-\ell)$, i.e. log-normal $F_{ii}$ with depth-linear spread. Log-normal quantile analysis gives
-$$
-\log(T_1/T_3) \;\approx\; 3.47 \, \sigma \, \sqrt{2 L} \;\propto\; \sqrt{L}.
-$$
+Random-matrix products motivate a candidate mechanism. Applying Hanin–Nica to parameter-level, probe-averaged sensitivities requires additional proof; see corrected Appendix B. The following historical finite-range tests are preserved and require comparison to competing functional forms.
 
 We test this empirically (`experiments/v6_0_depth_mechanism/depth_sweep.py`) with 7 depths $L \in \{2,3,4,6,8,12,20\}$ × 5 seeds on untrained ReLU MLPs at width 64, dim 16, 1000 FIM probes. Observed (seed mean):
 
@@ -424,9 +419,9 @@ A modern-architecture depth sweep (V9, `experiments/v9_modern_arch/resnet_gpt2_d
 
 † **Footnote on ResNet-50 V1 magnitude.** The 5-seed multi-seed mean is $10^{27.4 \pm 0.2}$, with per-seed values spanning $1.5 \times 10^{27}$ to $3.3 \times 10^{27}$. The extreme magnitude is driven by an effectively-zero bottom 50 % (T₃ at fp64 underflow, $\approx 10^{-21}$) — a consequence of dead-ReLU activations whose gradients zero out the lower-tier FIM diagonals. The dichotomy *direction* is unaffected; the partition-free statistics (Gini = 0.99, top-1 % mass = 0.76) are robust. Reviewers should read this row's $T_1/T_3$ as "extreme heavy-tail consistent with dead-ReLU floor at fp64 precision," not as a stable point estimate.
 
-The dichotomy magnitude *increases monotonically* with both parameter count and training-data richness, exactly as the depth-linear-log-variance mechanism predicts.
+The recorded magnitudes vary nonmonotonically with parameter count and training conditions.
 
-The V5.0 empirical dichotomy is therefore no longer phenomenology: deep layered sequential systems have log-normal $F_{ii}$ with depth-linear variance, producing exponential-in-$\sqrt{L}$ tier ratios. We have now empirically verified this prediction across **six independent substrate classes** — untrained MLP, trained MLP, random boolean circuits, vanilla pre-norm transformers, balanced binary tensor networks, and ResNet residual stacks (V9, $R^2 = 0.999$ over depths 4-32) — all passing $R^2 \geq 0.94$ on the √L fit. Spatially-parallel and shallow systems have no depth-composition chain, so the log-variance stays $O(1)$ and the tier ratio stays $O(1)$. A U(1) gauge-coupling (β) sweep (V7.1, `experiments/v5_0_lattice_qcd/beta_sweep.py`, 5 β values from 0.1 to 5.0 — spanning 1.5 orders of magnitude across the deconfinement crossover — 3 seeds each at L=6, d=4) further confirms that the rest-side ratio is gauge-coupling-invariant: T1/T3 = 1.740, 1.739, 1.719, 1.759, 1.789 at β = 0.1, 0.5, 1.0, 2.0, 5.0 respectively, with per-β CV ≤ 1.25 %. The β-to-β variation (~4 %) is of the same order as the intra-β seed variation; no structural change at the crossover. See `docs/v6_0_mechanism_hanin_nica.md` and Appendix B for the full derivation.
+The V5.0 empirical dichotomy remains a reported panel observation. A common log-normal population mechanism across these systems has not been proved. Existing gauge-coupling and architecture experiments remain in the repository for reanalysis.
 
 **Pretrained-checkpoint provenance.** All production-scale results use the canonical published torchvision / HuggingFace pretrained weights, downloaded by the script `experiments/v9_modern_arch/imagenet_resnet50_fim.py` (and analogous files) at runtime. Exact identifiers and SHA-256 of the downloaded `.pth` / `.safetensors` files are pinned in `docs/claim_manifest.json`:
 
@@ -439,7 +434,7 @@ The V5.0 empirical dichotomy is therefore no longer phenomenology: deep layered 
 
 We do *not* access raw ImageNet or WebText data; FIM-diagonal probes are drawn from ImageNet-statistics-normalised Gaussian inputs (vision) and from a fixed 12-sentence English text sample (language). The pretrained weights themselves are the only product of the original training data that enters our analysis. This addresses the broader-impact concern of data-provenance uncertainty (§7).
 
-**Asymptotic-family context.** The functional form $\log(T_1/T_3) = c\,\sigma\,\sqrt{L} + o(\sqrt{L})$ places the FIM tier ratio in the same broad subexponential-in-$\sqrt{\text{scale}}$ asymptotic family as several classical results in additive combinatorics — most prominently the Hardy–Ramanujan partition asymptotic $p(n) \sim (4n\sqrt{3})^{-1} \exp\!\bigl(\pi \sqrt{2n/3}\bigr)$ \cite{hardy1918asymptotic}. We claim a *shape neighbourhood*, not a derivation: the $\sqrt{L}$ growth in our setting comes from log-normal quantile algebra applied to Hanin–Nica's depth-linear log-FIM variance (Theorem 1' + Corollary 1, Appendix B), not from any partition-counting or generating-function identity, and the underlying mechanisms (saddle-point on the modular form $\eta(\tau)^{-1}$ vs. truncated-Gaussian moment generating functions) are unrelated. The shared form is suggestive of a wider "deep, layered, structurally-constrained accumulation" universality for which no single proof framework yet covers both random-Jacobian product spectra and integer-partition counts. We flag the neighbourhood as positioning context — it answers a likely reviewer question of "why $\sqrt{L}$ specifically?" by noting that this exponent is shared with one of the oldest deep-counting asymptotics in mathematics — but is not load-bearing for any claim in this paper.
+**Historical analogy withdrawn.** The earlier comparison with square-root-exponential partition asymptotics is not justified by the large-variance log-normal identity.
 
 ### 4.7 Estimator validation: probe convergence and dtype stability (V6.0b)
 
@@ -507,9 +502,9 @@ The three-tier FIM diagonal hierarchy is:
 
 **Upper-bound compatibility and the V1.2 → V3.0 NTK gap closure.** The FIM tier hierarchy is compatible with the NTK continuum-limit upper bound $\alpha \le 1/2$ on the SV ratio (Jacot et al., 2018). Our V1.2 10-width fit gave $\alpha = 0.566$ — apparently $0.066$ above the bound. The V3.0 cluster-scale extension (adding 589 M and 1.45 B parameter points on A100) brought the 12-width fit to $\alpha = 0.516 \pm 0.075$ (95 % bootstrap CI), within $0.016$ of the NTK bound and consistent with $\alpha = 1/2$ at the $0.21\sigma$ level. The discrepancy is a finite-width artifact (Yang & Hu 2021 [15]; Hayase & Karakida 2020 [32]): at finite $n$ there is a positive $O(n^{-1/2})$ correction that adds to the asymptotic $N^{1/2}$ scaling, biases the empirical exponent upward, and shrinks as the cluster-scale points dominate the fit. We document this resolution in `docs/v1_1_ntk_gap_closure.md` and include the per-width interior fits at multiple cutoffs in the supplementary code/JSON. No theory revision is required.
 
-**Log-normal mechanism (V6.0).** The Hanin–Nica 2020 theorem gives the core mechanism directly (§4.6): product of random Jacobians $\to$ log-normal gradient norm with depth-linear variance. This is the closest thing to a "theorem" that the paper provides for the dichotomy. Its predictions for *untrained* MLPs ($R^2 = 0.906$ on Var[log F] $\propto L$; $R^2 = 0.983$ on $\log T_1/T_3 \propto \sqrt{L}$) pass quantitatively. Training (V4.1) does *not* remove the log-normal shape; it reduces the per-layer variance coefficient $\sigma$ by factor 4–24, corresponding to a reduction in tier ratio but preservation of the $\sqrt{L}$ functional form.
+**Log-normal mechanism hypothesis (V6.0).** Existing data report a finite-range square-root depth fit and a variance-versus-depth fit. They do not establish an asymptotic law. The exact population ratio has distinct variance regimes; compare candidate fits using held-out depths and widths.
 
-**Large-$N$ convergence.** Beyond NTK, the monotone-with-$N$ stabilisation of FIM CV (10% → 1.51%) is suggestive of a thermodynamic-like limit in the parameter manifold: at finite $N$ the tier fractions $f_1, f_2, f_3$ fluctuate across seeds, but as $N \to \infty$ they appear to converge to well-defined values $(0.01, 0.49, 0.50)$ respectively. A formal large-$N$ theorem for the tier fractions themselves remains open.
+**Large-$N$ convergence.** The recorded seed variability is an empirical observation. Tier counts 1%, 49%, and 50% are defined by quantile partitioning and do not constitute a physical or thermodynamic prediction.
 
 ### 5.3 Limitations
 
@@ -524,7 +519,7 @@ The three-tier FIM diagonal hierarchy is:
 
 **Empirical dichotomy** (§4.5). Across 12 parameterised substrate classes, the FIM 3-tier diagonal ratio $T_1/T_3$ separates two groups by 2–6 orders of magnitude with complete rank separation ($p = 1.7 \times 10^{-17}$, Mann–Whitney $U$, $r = 1.000$). Deep layered sequential systems (MLP, CNN, ViT — trained or untrained — and random boolean circuits) have bootstrap 95 % CIs entirely above $100$. Four genuine shallow learners (linear / kernel / logistic / GP), a U(1) lattice gauge field, three dynamical-system controls, and a random-matrix ensemble all have CIs entirely below $100$. The boolean-circuit data point (no learning, no gradients, no probabilities, only layered composition) makes the dichotomy substrate-independent within its class.
 
-**Mechanism** (§4.6). The dichotomy is quantitatively predicted by Hanin & Nica (2020, Comm. Math. Phys. 376), who prove the log-normal limit of products of random Jacobians for ReLU MLPs at infinite depth and width. Log-normal quantile analysis gives $\log(T_1/T_3) \propto \sqrt{L}$; our 7-depth × 5-seed measurement confirms both the linear $\mathrm{Var}[\log F_{ii}] \propto L$ prediction ($R^2 = 0.906$) and the $\sqrt{L}$ tier-ratio prediction ($R^2 = 0.983$). A width sweep confirms the theorem's width-independence prediction. **Empirical extension and explicit narrowing.** The same scaling law holds at $R^2 \geq 0.94$ for trained MLPs (V6.2), random boolean circuits (V6.3), vanilla pre-norm transformers (V6.4), balanced binary tensor networks (V8.0), and BatchNorm ResNets (V9, $R^2 = 0.999$ slope 16.74). It *does not* hold for tied-embedding GPT-Tiny architectures (V9), where the slope is negative — a quantitative narrowing of the universality reach to architectures whose FIM tier-1 mass is not embedding-dominated. We treat this as an honest scope statement, not as evidence against the mechanism.
+**Mechanism (§4.6).** The historical empirical fits remain available. Appendix B corrects the log-normal asymptotics and withdraws the unrestricted pooling bound. No universal large-depth law or cross-coordinate physical diagnostic is established.
 
 A large-$N$ tier-fraction theorem (formal proof that the limit fractions $(0.01, 0.49, 0.50)$ are well-defined under a specified parameter-prior class) and a tighter mechanism for residual + attention architectures are left open for future work. **Three distinct from-scratch trajectory patterns are documented in §4.6**, with a hierarchy: (A) CIFAR-10 ResNet-18 monotonic *decrease* — also confirmed at canonical-full-ImageNet-1K-90-epoch scale on ResNet-50 (V11.4, $T_1/T_3$ drops 2 300× by epoch 30); (B) Imagenette ResNet-50 *increase* with epoch-1 transient peak — now re-framed as a small-data-regime outlier (10-class, 13 k images), since the same ResNet-50 architecture follows Pattern A at full ImageNet-1K scale; (C) Imagenette ViT-B/16 jump-from-below-threshold (random init $T_1/T_3 = 0.37$, epoch 1 jumps to $> 10^5$, epoch 10 settles at $2.9 \times 10^4$). The dichotomy magnitude is preserved across all three patterns at every trained checkpoint; trajectory *direction* is architecture-and-dataset-specific. Cosmological framings of the deep-layered-sequential class (Vanchurin 2020; Anonymous 2026) are out of scope for this paper and discussed only briefly in Appendix C.
 
@@ -610,127 +605,40 @@ harmonic × 6 + CA × 6 + random-matrix × 6). Implementation:
 Full script: `experiments/v5_0_dichotomy_stats/dichotomy_stats.py`.
 Raw outputs: `experiments/v5_0_dichotomy_stats/dichotomy_stats_results.json`.
 
-## Appendix B — Log-normal tier-ratio identity (§4.6)
+## Appendix B — Corrected log-normal tier ratio and its limits
 
-This appendix gives a self-contained proof of the load-bearing identity
-that converts Hanin & Nica's product-of-random-matrices log-normal limit
-into our $\sqrt{L}$ scaling prediction. The identity itself is general:
-it holds for any log-normal random variable, not just the FIM diagonal.
+Let \(F=\exp(m+sZ)\), \(Z\sim N(0,1)\), \(s>0\), \(v=s^2\), and let \(z_a=\Phi^{-1}(a)\), \(z_b=\Phi^{-1}(b)\) for fixed \(0<b<a<1\). Define \(T\) as the upper conditional mean above quantile \(a\), divided by the lower conditional mean below quantile \(b\).
 
-**Theorem 1 (Log-normal tier-ratio identity).** Let $F$ be a positive
-random variable with $\log F \sim \mathcal{N}(m, v)$. For any quantile
-levels $\alpha \in (0, 1)$ and $\beta \in (0, 1)$ with $\alpha + \beta < 2$
-(non-overlapping tails or overlapping windows), define
-$$
-T(\alpha, \beta) \;:=\; \frac{\mathbb{E}\bigl[F \mid F > q_\alpha\bigr]}{\mathbb{E}\bigl[F \mid F < q_\beta\bigr]}
-$$
-where $q_\alpha$ is the $\alpha$-quantile of $F$. Then
-$$
-\boxed{\;\log T(\alpha, \beta) \;=\; \sqrt{v} \cdot \bigl(\bar z_\alpha^+ - \bar z_\beta^-\bigr) \;+\; o(1)\;}
-$$
-where $\bar z_\alpha^+ := \mathbb{E}[Z \mid Z > \Phi^{-1}(\alpha)]$ and
-$\bar z_\beta^- := \mathbb{E}[Z \mid Z < \Phi^{-1}(\beta)]$ for the
-standard normal $Z \sim \mathcal{N}(0, 1)$.
+**Theorem 1 (exact identity, formerly Theorem 1').**
+Completing the square in the Gaussian integrals gives
+\[
+ E[F\mid Z>z_a]=e^{m+s^2/2}\frac{\Phi(s-z_a)}{1-a},
+ \qquad E[F\mid Z<z_b]=e^{m+s^2/2}\frac{\Phi(z_b-s)}{b}.
+\]
+Consequently
+\[
+ T=\frac{b}{1-a}\frac{\Phi(s-z_a)}{\Phi(z_b-s)}.
+\]
+The expression extends continuously to \(s=0\); the strict quantile conditioning of a degenerate random variable itself is undefined.
 
-*Proof.* Write $F = e^{m + \sqrt{v} Z}$ for $Z \sim \mathcal{N}(0,1)$. The
-event $\{F > q_\alpha\}$ is $\{Z > z_\alpha\}$ where $z_\alpha := \Phi^{-1}(\alpha)$. Then
-$$
-\mathbb{E}\bigl[F \mid F > q_\alpha\bigr]
-= e^m \cdot \mathbb{E}\bigl[e^{\sqrt{v}\, Z} \mid Z > z_\alpha\bigr].
-$$
-The truncated-Gaussian moment generating function admits a closed form (no asymptotics): for any $z_0 \in \mathbb{R}$ and $\sigma \in \mathbb{R}$,
-$$
-\mathbb{E}\bigl[e^{\sigma Z} \mid Z > z_0\bigr]
-\;=\; e^{\sigma^2/2} \cdot \frac{\Phi(\sigma - z_0)\;}{1 - \Phi(z_0)},
-\qquad
-\mathbb{E}\bigl[e^{\sigma Z} \mid Z < z_0\bigr]
-\;=\; e^{\sigma^2/2} \cdot \frac{\Phi(z_0 - \sigma)\;}{\Phi(z_0)}.
-$$
-(Standard derivation by completing the square in the integrand; e.g. Owen 1980.) Substituting $\sigma = \sqrt{v}$, the upper-tail factor cancels the lower-tail factor's $e^{\sigma^2/2}$ when we form the ratio, leaving
-$$
-\boxed{\;
-T(\alpha, \beta) \;=\; \frac{\Phi(\sqrt{v} - z_\alpha)\,/\,(1 - \Phi(z_\alpha))}{\Phi(z_\beta - \sqrt{v})\,/\,\Phi(z_\beta)}.
-\;}
-$$
-This is **Theorem 1' (exact form)** — an exact, finite-$v$ closed-form expression for the tier ratio of any log-normal random variable. Taking logs and using the tail expansion
-$\log \Phi(\sigma - z_0) = \sigma\, \bar z_{> z_0} - \tfrac{1}{2}\sigma^2 + \log(1 - \Phi(z_0)) + O(\sigma^3)$
-for the upper tail (and the analogue for the lower tail), the $\sigma^2$ terms cancel in the ratio and the $\log(1 - \Phi(z_0))$ and $\log \Phi(z_0)$ terms cancel against the denominators in $T(\alpha, \beta)$, yielding
-$$
-\log T(\alpha, \beta) \;=\; \sqrt{v}\,(\bar z_\alpha^+ - \bar z_\beta^-) \;+\; O(v).
-$$
-Theorem 1 (the $o(1)$-form above) is the leading-order $\sqrt{v}$ asymptotic of Theorem 1'. *Remark on the lower-order term.* The $O(v)$ correction in Theorem 1' is computable: it arises from the difference between the truncated-Gaussian-moment expansion and the exact $\Phi$ quotient. For the canonical FIM partition ($\alpha = 0.99$, $\beta = 0.50$, $z_\alpha \approx 2.326$, $z_\beta = 0$) at the V6.0 measured $v = \sigma^2 L$ with $\sigma \approx 1.69$, the exact form Theorem 1' gives a slope of $c_{\text{exact}}(\sigma, L)$ that interpolates from the asymptotic $c \approx 4.90$ at $L \to \infty$ to a slightly larger finite-$L$ slope. We tabulate the exact-vs-asymptotic comparison in §4.6.
+**Corollary 1 (two regimes).** Taylor expansion at \(s=0\), using the derivative of \(\log\Phi\), yields
+\[
+ \log T=s\left(\frac{\phi(z_a)}{1-a}+\frac{\phi(z_b)}{b}\right)+O(s^2).
+\]
+This is a SMALL-variance expansion. For \(s\to\infty\), the numerator tends to 1 and Mills' ratio gives
+\[
+ \log T=\frac{(s-z_b)^2}{2}+\log(s-z_b)+\frac12\log(2\pi)+\log\frac{b}{1-a}+o(1).
+\]
+Thus \(\log T\sim v/2\). If \(v\sim cL\), \(c>0\), this population model predicts asymptotically linear depth, not square-root depth. The earlier large-depth square-root corollary is withdrawn. Finite samples, atoms at zero, layer mixtures, and correlated parameter gradients need separate analysis. Hanin–Nica's matrix-product result does not establish the population model for the parameter-level Fisher observable.
 
-**Pooling-error bound (Proposition 2).** In experiments we pool the FIM diagonal across all parameter indices $i$, where $\log F_{ii}$ is a *layer-stratified mixture* of Gaussians with parameters $(\mu_\ell + 2\mu(L-\ell), \sigma_\ell^2(L-\ell))$ rather than a single Gaussian. Let $\bar v = \frac{1}{L} \sum_\ell \sigma_\ell^2 (L - \ell)$ be the layer-averaged variance and $\Delta v_\ell = \sigma_\ell^2(L-\ell) - \bar v$ the per-layer deviation. Then by Jensen's inequality and the convexity of the exponential,
-$$
-\bigl|\,\log T_{\text{pooled}} - \log T_{\text{single-Gaussian}}(\bar v)\,\bigr|
-\;\le\; \tfrac{1}{2} \sqrt{\tfrac{1}{L}\sum_\ell (\Delta v_\ell)^2} \cdot |\bar z_\alpha^+ - \bar z_\beta^-| \;+\; O(L^{-1/2}).
-$$
-The bound is tight when $\Delta v_\ell \to 0$ (every layer contributes equally) and degrades only with the *spread* of per-layer log-FIM variances and an $O(L^{-1/2})$ correction from the finite-mixture approximation. Empirically (V6.0c numerical verification, `experiments/v6_0_mechanism/v6_0c_pooling_error_bound_results.json`), the bound is **satisfied at $L \in \{4, 8, 12\}$** with measured spread/$\bar v$ ratio $\in [0.76, 1.62]$, and is too tight at $L = 2$ where the layer-mixture has too few components for the asymptotic. We therefore claim the bound holds for $L \geq 4$ (the regime in which Proposition 1's "depth $\geq 4$" assumption already kicks in). *Proof.* Direct application of Jensen ($\log E \le E \log$ for the convex part of $T$) and a second-order Taylor expansion of $\log T(\alpha, \beta; v)$ around $\bar v$ on each layer's contribution; full derivation and numerical verification in `experiments/v6_0_mechanism/pooling_error_bound.py`. $\square$
+**Proposition 2 (withdrawn in its unrestricted form).** Consider four equally weighted log-normal populations with common positive variance \(v\), two log-means 0 and two log-means \(M\). For the top 1% and bottom 50% mean ratio, the upper conditional mean grows at least proportionally to \(e^M\). The bottom-half mean is bounded above by the mean of the low-mean half of the mixture: the bottom-half quantile selection minimizes the integral over events of probability one half (allow a random tie break). Thus the ratio diverges, despite zero between-layer variance spread. A bound depending only on the variance spread cannot hold uniformly in layer means. Existing numerical checks on a few mixtures do not prove the bound. Any replacement requires explicit hypotheses controlling means, weights and tails.
 
-The same computation for the
-bottom tail gives $\mathbb{E}[F \mid F < q_\beta] = e^m \cdot e^{\sqrt{v} \bar z_\beta^-}(1 + o(1))$.
-Taking the ratio cancels $e^m$ and gives the boxed identity. $\square$
+**Coordinate counterexample.** In the Gaussian location family with unit covariance, \(F_\theta=I\). Under \(\theta=D\eta\), for positive diagonal invertible \(D\), \(F_\eta=D^2\). Arbitrarily large diagonal tiers can therefore appear in a shallow model without changing its distributions. Conversely, an SPD Fisher tensor can be whitened at a point by a change of coordinates. Coordinate-dependent summary metrics are not intrinsic observables. An independently specified positive reference metric \(G\) transforming by the same congruence gives invariant generalized eigenvalues of \((F,G)\), but no canonical \(G\) is established here.
 
-**Corollary 1 (FIM tier-ratio scaling under Hanin-Nica).** Under the Hanin
-& Nica (2020) assumptions on a depth-$L$ ReLU MLP with i.i.d. Gaussian
-weights at infinite width, $\log F_{ii}$ is asymptotically Gaussian with
-variance $v = 2\sigma^2 (L - \ell_{ii})$ for parameter $i$ at layer
-$\ell_{ii}$. Averaging the layer index uniformly over $\{0, \ldots, L-1\}$
-gives $v$ proportional to $L$. Substituting into Theorem 1:
-$$
-\log\!\left(\frac{T_1}{T_3}\right) \;=\; c \,\sigma\, \sqrt{L} \;+\; o(\sqrt{L}),
-\qquad c = (\bar z^+_{0.99} - \bar z^-_{0.50})\sqrt{2}.
-$$
-Numerically, $\bar z^+_{0.99} \approx 2.665$ and $\bar z^-_{0.50} \approx -0.798$,
-so $c \approx 4.90$.
-
-**Numerical sanity check.** For ReLU with i.i.d. Gaussian Kaiming weights,
-direct simulation of $(\phi'(W^T x))^2$ gives $\sigma \approx 1.69$ at
-finite width 64, predicting slope $c \sigma = 4.90 \cdot 1.69 \approx 8.3$.
-The empirical V6.0 slope is $11.5$ (within 39 % of the prediction); the
-deficit is attributable to (i) finite width ($n = 64$ rather than the
-theorem's $n \to \infty$), (ii) the identity's $o(1)$ correction at
-moderate $\sigma$, and (iii) the discretisation of $\ell_{ii}$ over a
-finite layer count.
-
-The remaining derivation in this appendix is the per-layer Jacobian
-calculation that connects Hanin–Nica's output-gradient theorem to the
-parameter-level $F_{ii}$:
-
-For a parameter $\theta_i$ in layer $\ell$, the per-sample loss gradient
-factors as
-$\partial \mathcal{L} / \partial \theta_i = g_\ell(x) \cdot J_{\ell \to L}(x)$,
-where $g_\ell$ is the local "direct" gradient at layer $\ell$ and
-$J_{\ell \to L} = \prod_{k=\ell+1}^{L} W_k D_k$ is the downstream Jacobian
-chain. Applying Hanin–Nica to the chain of length $L - \ell$ gives
-$\log \|J_{\ell \to L}\|^2 \sim \mathcal{N}(\mu(L-\ell), \sigma^2(L-\ell))$;
-the FIM diagonal is then the sample average of the squared gradient, and
-a further expectation over samples gives
-$$
-\log F_{ii} \;\sim\; \mathcal{N}\bigl(\mu_0 + 2\mu(L-\ell), \;\; 2\sigma^2(L-\ell)\bigr).
-$$
-Theorem 1 above then converts this layer-resolved Gaussian to the
-$T_1/T_3$ tier ratio. Specialising the partition to $\alpha = 0.99$,
-$\beta = 0.50$ recovers the boxed identity
-$\log(T_1/T_3) \approx 3.47\,\sqrt{v}$ used in §4.6's empirical comparison.
-
-Substituting the per-layer-averaged Hanin–Nica variance $v = 2\sigma^2 L$
-(averaging $\ell$ over $\{0, \ldots, L-1\}$ gives $v \propto L$ with a
-proportionality fixed by the activation):
-$$
-\boxed{\; \log(T_1/T_3) \;\approx\; c \,\sigma\, \sqrt{L}, \quad c \approx 3.47\sqrt{2} \approx 4.9. \;}
-$$
-
-V6.0's measured slope of $11.5$ at $\sigma \approx 1.69$ gives
-$c \approx 11.5 / 1.69 = 6.8$, within 39 % of the derivation's value $c
-\approx 4.9$. The deficit is attributable to (i) finite width (the
-theorem is asymptotic in $n$), (ii) the tier partition being a simple
-top/bottom cut rather than an exact log-normal quantile expectation, and
-(iii) higher-order $O(\sigma^4)$ corrections at moderate depth.
 
 ## Appendix C — Cross-substrate mechanism table (§4.6 verification)
 
-The Hanin–Nica $\sqrt{L}$ scaling prediction $\log(T_1/T_3) = c \, \sigma \, \sqrt{L} + o(\sqrt{L})$ with $c \approx 4.90$ (Theorem 1') gives a *substrate-specific* slope prediction once the per-substrate $\sigma$ (Var[$\log F_{ii}$] coefficient on $L$) is measured. We list the prediction-vs-measurement comparison for every substrate where we ran the per-depth sweep:
+The following historical slope-comparison table is retained for reproducibility. Its predicted slopes used the withdrawn large-depth interpretation; they are not theorem predictions. Refit to the corrected exact formula and competing models before using this table scientifically.
 
 | Substrate | Measured $\sigma$ | Predicted slope $c\sigma$ | Measured slope | $R^2$ on √L fit | Pred/meas ratio | Verdict |
 |---|---|---|---|---|---|---|
@@ -746,13 +654,13 @@ The Hanin–Nica $\sqrt{L}$ scaling prediction $\log(T_1/T_3) = c \, \sigma \, \
 | RNN (V9.3) | — | — | flat below threshold | — | — | temporal ≠ depth-stack |
 | LSTM (V9.3) | — | — | flat above threshold | — | — | temporal ≠ depth-stack |
 
-Reading: every substrate where the Hanin–Nica assumptions reasonably apply (untrained MLP, trained MLP, boolean circuit, vanilla transformer, tensor network) gives a measured slope within $5$–$39\%$ of the closed-form prediction, with $R^2 \geq 0.94$. The residual-stream architecture (V9 ResNet) gives the *highest* $R^2$ (0.999) but a 4× amplified slope, which is exactly what residual addition predicts: the residual stream accumulates per-layer log-FIM variance more aggressively than a non-residual stack at the same depth. The four narrowing cases (GPT-Tiny tied/untied, Mamba SSM, RNN/LSTM) are gated or temporal-composition substrates where the assumption fails and the slope is correspondingly attenuated. This table converts the qualitative "mechanism is universal" claim into a quantitative substrate-by-substrate prediction-vs-measurement comparison, with no post-hoc parameter-fitting per substrate.
+Reading: these are historical finite-range fits. Differences between predicted and measured slopes have not been established as finite-width or architectural corrections. No universal asymptotic conclusion follows.
 
 ## Appendix D — Out-of-scope cosmological framing (note only)
 
 This appendix is included for context; nothing in the empirical or mechanistic results above depends on it.
 
-The neural-network-cosmology programme of Vanchurin (Entropy 22, 2020) and Anonymous (2026) hypothesises that physical law, coupling constants, and gauge-degree-of-freedom statistics emerge from a deep-layered-sequential substrate. Our results establish that the FIM tier hierarchy is (i) a property of "deep layered sequential composition" as a computational primitive (§4.5; boolean-circuit data point), and (ii) absent from spatially-parallel quantum-field substrates (U(1) and SU(2) lattice gauge fields, §4.5). If the universe's fundamental substrate falls inside the "deep layered sequential composition" class, the FIM tier hierarchy would be a *necessary signature* of that class; if it falls outside (e.g. spatially-parallel QFT), the hierarchy would not appear. We make no claim about which side of this distinction nature occupies; we only provide the empirical and mechanistic foundation that any such claim would need to build on. The contrasting *spatially-parallel-lattice* form of the simulation hypothesis — in which a finite lattice spacing imposes a UV momentum cutoff and a rotational-symmetry-breaking signature (a cosmic-ray spectrum cutoff and anisotropy), per Beane–Davoudi–Savage (Eur. Phys. J. A 50, 2014) — is discussed in that work. That signature is *spatial* and orthogonal to the *spectral / depth* signature studied here; the two hypotheses are distinguishable by what they predict, and recording both only sharpens what the FIM tier hierarchy is (a deep-layered-sequential signature) and is not (a spatial-discreteness signature).
+The neural-network-cosmology programme motivates a separate falsifiable computational-substrate research track. The measured hierarchy is panel- and coordinate-dependent; it is neither a necessary nor sufficient signature of a neural universe. A physically specified invariant observable, a generative dynamical model and independently distinguishable predictions are required. See the master research plan.
 
 **Free-parameter count of the observed universe (context note, conjectural).** Any "universe-as-computation" framing inherits a hard target: the Standard Model of particle physics plus minimal cosmology is fully specified by a small finite set of dimensionless free parameters that are *measured, not derived* — conventionally counted as **26 fundamental constants**. The standard accounting is 19 Standard-Model parameters (9 charged-fermion masses, 3 CKM mixing angles + 1 CP phase, 3 gauge couplings $g_1, g_2, g_3$, the Higgs vacuum expectation value and Higgs mass / quartic, and the QCD vacuum angle $\theta_{\mathrm{QCD}}$) + 7 neutrino-and-cosmology parameters (3 neutrino masses, 3 PMNS mixing angles + 1 CP phase — i.e. +7 once Dirac neutrino masses and lepton mixing are included), giving 26. (Counts in the literature range 25–31 depending on Dirac-vs-Majorana neutrino treatment, inclusion of $\Lambda$/dark-energy density, and whether $\theta_{\mathrm{QCD}}$ is counted; we use 26 as the canonical figure.) The relevance to this programme is purely structural and remains **open / out of scope**: *if* the fundamental substrate is a deep-layered-sequential computation, these 26 constants would correspond to the substrate's irreducible parameterisation — the analogue of a network's non-learnable hyperparameters rather than its trained weights. We make no claim that the substrate reproduces this count; we record it only as the quantitative benchmark any such claim must eventually meet. No main-paper or mechanistic result depends on this note.
 

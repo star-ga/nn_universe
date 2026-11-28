@@ -1,3 +1,11 @@
+# V6.0 — Random-matrix mechanism: correction and audit status
+
+2026-11-28: The former universal large-depth square-root derivation is withdrawn. The original file is retained in Git history at the parent revision. The exact formula and both asymptotic regimes, the pooling counterexample and coordinate counterexample are in Appendix B of `fim_tier_hierarchy_neurips2026.md`. Historical V6–V11 experiments remain unchanged. Their finite-range fits must be independently reproduced and compared with exact finite-variance, linear, square-root and alternative models on held-out depth/width. Hanin–Nica's gradient/matrix-product theorem requires an explicit bridge to probe-averaged parameter-level Fisher; no such general bridge is established here. No width-independent coefficient or physical universality is asserted. See `CLI_RESEARCH_EXECUTION_SPEC.md` for the next tasks.
+
+## Historical source (not current theorem authority)
+
+<details><summary>Original mechanism note, retained for audit only</summary>
+
 # V6.0 — Product-of-Random-Matrices mechanism for the FIM tier hierarchy
 
 **Phase:** V6.0 — mechanism behind V5.0's empirical dichotomy.
@@ -423,3 +431,6 @@ on the table without pretending to answer it.
 ---
 
 *[License removed for anonymous review]. V6.0 mechanism for the V5.0 dichotomy.*
+
+
+</details>

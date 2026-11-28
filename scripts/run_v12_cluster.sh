@@ -27,6 +27,11 @@
 
 set -euo pipefail
 
+# Historical runner: not qualified for scientific or paid execution.
+# See docs/CLI_RESEARCH_EXECUTION_SPEC.md for admission and repair requirements.
+echo 'BLOCKED: legacy V12 runner has known dispatch, coverage and evidence defects. Read docs/CLI_RESEARCH_EXECUTION_SPEC.md.' >&2
+exit 2
+
 MODE="${1:-local}"
 HOST_B="${2:-}"
 

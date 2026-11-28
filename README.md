@@ -4,7 +4,11 @@ Computational and statistical validation of the Fisher Information Matrix
 diagonal tier hierarchy as a panel-bounded empirical regularity of deep
 layered sequential computation.
 
-## Headline result
+## Current research status (2026-11-28)
+
+Research is ongoing; manuscript is a draft. Start with [CLI execution specification](docs/CLI_RESEARCH_EXECUTION_SPEC.md), [master plan](docs/UNIVERSE_RESEARCH_MASTER_PLAN_2026-11-28.md), and [master roadmap](docs/ROADMAP.md). The exact log-normal identity has small- and large-variance regimes. The previously claimed universal square-root asymptotic and unrestricted pooling theorem are withdrawn; existing numerical results are historical reports pending independent audit. The raw diagonal hierarchy is coordinate-dependent. No physical simulation claim is established. Do not launch the legacy V12 scheduler until qualification.
+
+## Historical headline results (interpretation under correction)
 
 **The FIM three-tier diagonal hierarchy is a mechanism-backed universality
 signature of deep layered sequential computation.** Across 12 parameterised
