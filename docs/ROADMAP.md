@@ -1,5 +1,13 @@
 # nn_universe — Master Roadmap
 
+## Active research program — 2026-11-28
+
+Clarification: research is ongoing; the manuscript is a draft and has not been submitted to arXiv. The historical NeurIPS packaging and camera-ready language below records earlier planning, not confirmation of submission or acceptance. Actual venue status and local-only artifacts must be reconciled before release.
+
+The active scientific plan is [Formal computational cosmology research program](UNIVERSE_RESEARCH_MASTER_PLAN_2026-11-28.md). It defines the P0 mathematical correction gates and WP0–WP8 through formal computational models, causal geometry, quantum mechanics, gravity, matter, observational discrimination and publication. The [null-cone information geometry research proposal](null_cone_information_geometry_2026-11-28.md) is a separate ongoing research lane. Correct the mathematical foundations before treating the existing scaling claim as theorem support for physics. Preserve locked preregistrations and historic results; new experiments require separate protocols. No submission, paid compute, public proof claim, history rewrite or change of repository visibility is authorized by these notes.
+
+## Historical roadmap (retained for provenance)
+
 **Last updated:** 2026-05-13
 **Current status:** NeurIPS 2026 main-track submission packaged (9 pages, anonymous, pre-submission rigor review complete). V12 cluster follow-up planned, scripts landed, awaiting compute. All in-paper wordsmithing gaps closed.
 
