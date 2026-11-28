@@ -1,6 +1,6 @@
-# Null-cone quantum gravity and causal information geometry — Stage 3 research proposal
+# Null-cone quantum gravity and causal information geometry — ongoing research proposal
 
-Date: 2026-11-28. Status: proposed, no experiments run, no theory claim. Separate from V12 and the submitted FIM paper.
+Date: 2026-11-28. Status: proposed, no experiments run, no theory claim. A separate research lane within the ongoing nn_universe investigation. Clarification (2026-11-28): the FIM manuscript is a draft, not submitted to arXiv; research is unfinished. Results from this lane may inform the evolving draft after independent validation.
 
 ## External sources
 - Based on recent research: a null-cone quantization proposal and a published counterargument to inspect, not an established refutation.
@@ -24,6 +24,6 @@ Reuse V6 depth sweeps, V8 tensor-network experiments, V5/V7 lattice-gauge contro
 - If sqrt(depth) fails on held-out families, report failure, not post-hoc fit.
 - If normalization, derivative, positivity, composition or refinement checks fail, stop the physical interpretation.
 - Preserve raw arrays, seeds, configuration, exact source revisions, environment, resource receipts and failed runs. Separate toy numerical results from mathematical proofs and physical predictions.
-- CPU pilot first; no paid compute without approval. No changes to locked V12 predictions or submitted paper. Existing submission/anonymity restrictions and architecture review remain binding; publication requires separate clearance.
+- CPU pilot first; no paid compute without approval. Do not alter locked V12 predictions retroactively. The evolving paper draft may incorporate independently validated findings, with scope and limitations explicitly stated. Existing anonymity and publication governance remain in force unless separately clarified by the owner; architecture review and publication clearance are required.
 
 Deliverable after review: a separate preregistration and small reproducible pilot, not a new gravity claim.
