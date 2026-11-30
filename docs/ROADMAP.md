@@ -149,3 +149,8 @@ If rejected:
 2. **V12 commits A–I** are independent and can be picked up in dependency order (A → B → C → D → E → F → G → H → I).
 3. **Anything outside V12** belongs in a separate roadmap (e.g. `docs/preregistration_v2.md` for cosmology-side work, mind-mem repo for memory-system work, patent docs for IP work).
 4. Pre-submission rigor review notes are stored locally only; this public repo carries the locked predictions + falsifiers (`docs/preregistration_v3.md`), not the review correspondence.
+
+## Hadwiger 3D geometric proof reconstruction (2026-11-30)
+
+Status: BACKLOG / NOT_RUN. Source: recent research; pin exact revision, statements and rights before reuse. Exploratory mathematical-method transfer only: investigate affine normalization and convex support-function representations for already defined information-geometric objects. Establish convexity and dimension first; compare normalized versus original metrics, invariance, extremal configurations and controlled limits. Use synthetic convex/nonconvex controls and reject unjustified geometry or spacetime claims. No Hadwiger implication for emergent physics, gravity or simulation. Preserve existing scientific priorities and falsifiability gates.
+
