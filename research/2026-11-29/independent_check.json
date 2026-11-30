@@ -1,0 +1,98 @@
+{
+  "scope": "independent second implementation; not a proof",
+  "panel": {
+    "n_deep": 46,
+    "n_control": 50,
+    "U": 2300.0,
+    "auc": 1.0,
+    "deep_above_100": 45,
+    "control_above_100": 0,
+    "deep_min": 88.81481238788733,
+    "control_max": 85.98255081350273
+  },
+  "boundary": {
+    "1": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    },
+    "2": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    },
+    "3": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    },
+    "4": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    },
+    "5": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    },
+    "6": {
+      "full_equals_3_16_identity": true,
+      "endpoint_rank": 1,
+      "full_minus_observed_psd": true,
+      "control_wrong_constant_rejected": true
+    }
+  },
+  "lognormal": {
+    "definition": "top-q mean over bottom-q mean, q=0.01, X lognormal",
+    "rows": [
+      {
+        "sigma": 0.1,
+        "log_T": 0.5330588230079405,
+        "log_T_over_sqrt_v": 5.330588230079405,
+        "log_T_over_half_v": 106.61176460158808
+      },
+      {
+        "sigma": 0.2,
+        "log_T": 1.0662136113074725,
+        "log_T_over_sqrt_v": 5.3310680565373625,
+        "log_T_over_half_v": 53.310680565373616
+      },
+      {
+        "sigma": 1,
+        "log_T": 5.346789379617219,
+        "log_T_over_sqrt_v": 5.346789379617219,
+        "log_T_over_half_v": 10.693578759234438
+      },
+      {
+        "sigma": 4,
+        "log_T": 22.750344920965304,
+        "log_T_over_sqrt_v": 5.687586230241326,
+        "log_T_over_half_v": 2.843793115120663
+      },
+      {
+        "sigma": 16,
+        "log_T": 171.75774716286182,
+        "log_T_over_sqrt_v": 10.734859197678864,
+        "log_T_over_half_v": 1.341857399709858
+      },
+      {
+        "sigma": 64,
+        "log_T": 2204.7059640952516,
+        "log_T_over_sqrt_v": 34.448530688988306,
+        "log_T_over_half_v": 1.0765165840308846
+      },
+      {
+        "sigma": 256,
+        "log_T": 33372.72418018766,
+        "log_T_over_sqrt_v": 130.36220382885804,
+        "log_T_over_half_v": 1.0184547174129535
+      }
+    ]
+  }
+}
