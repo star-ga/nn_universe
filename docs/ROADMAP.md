@@ -1,7 +1,7 @@
 # nn_universe — Master Roadmap
 
 **Last updated:** 2026-05-13
-**Current status:** NeurIPS 2026 main-track submission packaged (9 pages, anonymous, pre-submission rigor review complete). V12 cluster follow-up planned, scripts landed, awaiting compute. All in-paper wordsmithing gaps closed.
+**Current status:** NeurIPS 2026 main-track submission packaged (9 pages, anonymous). V12 cluster follow-up planned, scripts landed, awaiting compute. All in-paper wordsmithing gaps closed.
 
 This is the single canonical place for "what's left, in what order, on what hardware, at what cost". Sub-docs below have detail.
 
@@ -10,7 +10,7 @@ This is the single canonical place for "what's left, in what order, on what hard
 ## TL;DR
 
 ```
-SUBMISSION-READY now  →  ./checkpoints/neurips2026_submission/paper.pdf  (9pp, anonymous)
+SUBMISSION-READY now  →  paper.pdf of the submission bundle  (9pp, anonymous)
                           docs/fim_tier_hierarchy_neurips2026.md  (source)
 
 NEXT SUBMISSION-WORK  →  V12 cluster follow-up (camera-ready / journal track)
@@ -26,16 +26,16 @@ NEXT SUBMISSION-WORK  →  V12 cluster follow-up (camera-ready / journal track)
 
 | Artifact | Path | Status |
 |---|---|---|
-| Paper PDF (main) | `./checkpoints/neurips2026_submission/submission/paper.pdf` | 9 pages, NeurIPS 2026 header, anonymous |
-| Supplementary PDF | `./checkpoints/neurips2026_submission/submission/supplementary.pdf` | 10 pages |
-| Submission bundle | `./checkpoints/neurips2026_submission/submission.zip` | refreshed |
-| Markdown source | `docs/fim_tier_hierarchy_neurips2026.md` | V11.8 + rigor-review fixes |
+| Paper PDF (main) | `submission/paper.pdf` (submission bundle, not in this repository) | 9 pages, NeurIPS 2026 header, anonymous |
+| Supplementary PDF | `submission/supplementary.pdf` (submission bundle, not in this repository) | 10 pages |
+| Submission bundle | `submission.zip` (not in this repository) | refreshed |
+| Markdown source | `docs/fim_tier_hierarchy_neurips2026.md` | V11.8 + pre-submission fixes |
 | Reproducibility | `docs/neurips_reproducibility_checklist.md` | filled |
 | Pre-registration v2 | `docs/preregistration_v2.md` | σ_min + α-drift |
 | Pre-registration v3 | `docs/preregistration_v3.md` | V12 items 1–5 locked |
-| Anonymity | `bcdde96` commit | passes **in the local tree only** |
+| Anonymity | Anonymous author block | applied in the current tree |
 
-Pre-submission rigor review complete. Honest-weak-accept territory; gaps that require new compute (not text edits) are enumerated in Stage 1 and pre-registered.
+Gaps that require new compute (not text edits) are enumerated in Stage 1 and pre-registered.
 
 ---
 
@@ -80,10 +80,10 @@ The orchestration script is idempotent. SHA-256-hash the preregistration_v3.md +
 
 ## Stage 2 — Camera-ready (after NeurIPS 2026 accept)
 
-If accepted (probability: weak-accept-likely given §5.3 honesty):
+If accepted:
 1. Run V12 (Stage 1) — 5–7 days
 2. Integrate V12 results — Commit I above
-3. Add acknowledgements (post-anonymity): advisors if any, case by case
+3. Add acknowledgements (post-anonymity): named advisors, if any
 4. Deanonymise: re-add `Anonymous Author(s)` → real author block in `wrapper.tex`
 5. License: restore from `[License removed for anonymous review]`
 6. Final pre-submission rigor review on camera-ready PDF
@@ -100,10 +100,10 @@ If rejected:
 
 | Item | Owner | Timeline |
 |---|---|---|
-| Formal Hanin–Nica extension theorem to attention/SSM/residual (V12 item 7) | Theorist collaborator post-acceptance (Hanin / Pennington) | Separate paper, ~6 months |
+| Formal Hanin–Nica extension theorem to attention/SSM/residual (V12 item 7) | Theorist collaboration after acceptance | Separate paper, ~6 months |
 | Multiplicative-chaos framing of the depth cascade | Reading item; feeds the row above | Unscheduled |
 | Reparameterization invariance of the tier hierarchy — see [docs/reparameterization_invariance_2026-08-31.md](reparameterization_invariance_2026-08-31.md) | Open falsifier; ~4-6 h CPU for the decisive toy case | Unscheduled |
-| Tier statistics on a deterministic MIND sort (`std/sort`): one sort per FIM array, selection for top-1% mass and T1/T3, the same bits on every host — see [docs/deterministic_sort_tier_stats_2026-11-29.md](deterministic_sort_tier_stats_2026-11-29.md) | Waits on MIND `std/sort` (float keys, 64-bit lengths, selection). Cross-check only, after the V12 verdicts; the V12 scripts stay locked | Unscheduled |
+| Tier statistics on a deterministic MIND sort (`std/sort`): one sort per FIM array, selection for top-1% mass and T1/T3, the same bits on every CPU, GPU, TPU and NPU host — see [docs/deterministic_sort_tier_stats_2026-11-29.md](deterministic_sort_tier_stats_2026-11-29.md) | Waits on MIND `std/sort` (float keys, 64-bit lengths, selection). Cross-check only, after the V12 verdicts; the V12 scripts stay locked | Unscheduled |
 | 4D + Lorentz-signature spacetime emergence | Parent framework, open theoretical question | Indefinite |
 | Real α-drift on UVES + HIRES + SDSS DR18 | Already in `docs/preregistration_v2.md` §2.C | Separate cosmology paper |
 
@@ -112,7 +112,7 @@ If rejected:
 ## Other open items in `submission_checklist.md`
 
 - [x] `docs/fim_tier_hierarchy_neurips2026.md` — final paper source
-- [x] `docs/fim_tier_hierarchy_neurips2026.pdf` — built via NeurIPS 2026 template (V11.8 + audit fixes)
+- [x] `docs/fim_tier_hierarchy_neurips2026.pdf` — built via NeurIPS 2026 template (V11.8 + pre-submission fixes)
 - [x] `docs/v6_0_mechanism_hanin_nica.md` — mechanism writeup
 - [x] `docs/preregistration_v2.md` — locked predictions (V2.0)
 - [ ] `docs/preregistration_v3.md` — V12 items locked (next commit F)
@@ -129,10 +129,6 @@ If rejected:
 
 ---
 
-## Files this roadmap supersedes
-
-- An earlier submission roadmap — superseded for the submission-readiness stage by Stage 0 above.
-
 ## Files this roadmap depends on
 
 - `docs/cluster_roadmap_v12.md` — V12 detail
@@ -143,13 +139,13 @@ If rejected:
 - `scripts/build_trimmed.sh` — paper-PDF build
 - `scripts/reproduce_main_results.sh` — full-pipeline replay
 
-## Decision rules for picking up work in this repo
+## Scope and change rules
 
-1. **Submission is ready** — do not edit `paper_main_v11_8_anon.md` unless camera-ready triggers (acceptance + V12 integration).
-2. **V12 commits A–I** are independent and can be picked up in dependency order (A → B → C → D → E → F → G → H → I).
-3. **Anything outside V12** belongs in a separate roadmap (e.g. `docs/preregistration_v2.md` for cosmology-side work, mind-mem repo for memory-system work, patent docs for IP work).
+1. **The submission text is frozen.** `paper_main_v11_8_anon.md` changes only when camera-ready triggers (acceptance + V12 integration).
+2. **V12 commits A–I** are independent and follow the dependency order A → B → C → D → E → F → G → H → I.
+3. **Work outside V12** has its own roadmap (for example `docs/preregistration_v2.md` for cosmology-side work, and the mind-mem repository for memory-system work).
 4. Pre-submission rigor review notes are stored locally only; this public repo carries the locked predictions + falsifiers (`docs/preregistration_v3.md`), not the review correspondence.
 
 ## Hadwiger 3D geometric proof reconstruction (2026-11-30)
 
-Status: BACKLOG / NOT_RUN. Source: recent research; pin exact revision, statements and rights before reuse. Exploratory mathematical-method transfer only: investigate affine normalization and convex support-function representations for already defined information-geometric objects. Establish convexity and dimension first; compare normalized versus original metrics, invariance, extremal configurations and controlled limits. Use synthetic convex/nonconvex controls and reject unjustified geometry or spacetime claims. No Hadwiger implication for emergent physics, gravity or simulation. Preserve existing scientific priorities and falsifiability gates.
+Status: planned, not started. Based on recent research (verify claims, revision and artifact rights before reproduction). Exploratory mathematical-method transfer only: investigate affine normalization and convex support-function representations for already defined information-geometric objects. Establish convexity and dimension first; compare normalized versus original metrics, invariance, extremal configurations and controlled limits. Use synthetic convex/nonconvex controls and reject unjustified geometry or spacetime claims. No Hadwiger implication for emergent physics, gravity or simulation. Preserve existing scientific priorities and falsifiability gates.

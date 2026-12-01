@@ -19,7 +19,7 @@ pattern.
 
 ## What a MIND path gives
 
-1. **The same bits on every host.** A sort is exact, but the sums after it are float
+1. **The same bits on every CPU, GPU, TPU and NPU host.** A sort is exact, but the sums after it are float
    sums, and their order changes with the numeric library and the CPU. MIND fixes the
    sort and the summation order, so a re-run on different hardware gives the same bits.
 2. **One sort per array instead of three,** plus a selection path for top-1% mass and T1/T3.
@@ -38,7 +38,7 @@ pattern.
 
 ## Rails
 
-- Do not edit the V12 scripts or `docs/preregistration_v3.md`. The preregistration locks
+- The V12 scripts and `docs/preregistration_v3.md` stay unchanged. The preregistration locks
   the scripts and the decision rules before compute. The V12 verdicts come from the
   locked numpy pipeline.
 - The MIND path is a cross-check. It runs after the V12 verdicts are recorded, and it

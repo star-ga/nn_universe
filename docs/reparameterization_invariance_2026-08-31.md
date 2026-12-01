@@ -146,3 +146,4 @@ than a defense — but only the failure branch is decisive.
   `experiments.v4_0_uniqueness.boolean_circuit`, which does not exist in the
   tree.** The V12 panel is unrunnable as committed. Unrelated to this note, but
   it blocks anything that reuses that harness.
+
