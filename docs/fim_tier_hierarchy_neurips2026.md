@@ -1,8 +1,8 @@
 # Fisher Information Tier Hierarchy: A Panel-Bounded Empirical Regularity of Deep Layered Sequential Computation
 
-<!-- Author block: handled by NeurIPS 2026 LaTeX template's [anonymous] option
-during the double-blind review phase. After acceptance, restore the
-de-anonymized author block per the camera-ready procedure. -->
+<!-- Author: Nikolai Nedovodin (STARGA, Inc.). The author block of the
+submission build is set by the NeurIPS 2026 LaTeX template's [anonymous]
+option during the double-blind review phase. -->
 
 **Submission under double-blind review (V11.8 revision, 2026-05-13)**
 

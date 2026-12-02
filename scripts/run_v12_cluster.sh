@@ -13,7 +13,7 @@
 #   ./run_v12_cluster.sh h100            # rent + run on H100 (prints runpod cmd)
 #
 # Inputs:
-#   $V12_OUT_DIR        default ./checkpoints/v12_cluster_followup
+#   $V12_OUT_DIR        default /data/checkpoints/v12_cluster_followup
 #   $HOST_A_NAME        default $(hostname)
 #   $HOST_B_NAME        passed as second arg in dual mode
 #   $WORK_QUEUE_FILE    default $V12_OUT_DIR/work_queue.txt  (SSH-locked)
@@ -30,7 +30,7 @@ set -euo pipefail
 MODE="${1:-local}"
 HOST_B="${2:-}"
 
-V12_OUT_DIR="${V12_OUT_DIR:-./checkpoints/v12_cluster_followup}"
+V12_OUT_DIR="${V12_OUT_DIR:-/data/checkpoints/v12_cluster_followup}"
 HOST_A_NAME="${HOST_A_NAME:-$(hostname)}"
 WORK_QUEUE_FILE="$V12_OUT_DIR/work_queue.txt"
 LOCK_DIR="$V12_OUT_DIR/.lock"
@@ -283,7 +283,7 @@ To run V12 on a rented H100:
 
   # Runpod community $1.99/hr template "PyTorch 2.5 + CUDA 12.4", 1× H100 80GB
   ssh root@<runpod-host>
-  git clone https://github.com/<anonymous>/nn_universe.git
+  git clone https://github.com/star-ga/nn_universe.git
   cd nn_universe
   pip install torch numpy scipy transformers accelerate bitsandbytes
   V12_OUT_DIR=/workspace/v12 scripts/run_v12_cluster.sh local

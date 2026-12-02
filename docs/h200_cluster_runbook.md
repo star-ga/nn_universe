@@ -20,7 +20,7 @@ Both live inside the same driver `sigma_min_validation.py`.
 #    Runpod: template "PyTorch 2.5 + CUDA 12.4", 1× H200, storage 100 GB.
 
 # 2. Clone and install.
-git clone https://github.com/<anonymous>/nn_universe.git
+git clone https://github.com/star-ga/nn_universe.git
 cd nn_universe
 pip install torch numpy scipy pytest
 

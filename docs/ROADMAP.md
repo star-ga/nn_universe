@@ -33,7 +33,7 @@ NEXT SUBMISSION-WORK  →  V12 cluster follow-up (camera-ready / journal track)
 | Reproducibility | `docs/neurips_reproducibility_checklist.md` | filled |
 | Pre-registration v2 | `docs/preregistration_v2.md` | σ_min + α-drift |
 | Pre-registration v3 | `docs/preregistration_v3.md` | V12 items 1–5 locked |
-| Anonymity | Anonymous author block | applied in the current tree |
+| Anonymity | Anonymous author block in the submission bundle only | the repository names the author: Nikolai Nedovodin (STARGA, Inc.) |
 
 Gaps that require new compute (not text edits) are enumerated in Stage 1 and pre-registered.
 
