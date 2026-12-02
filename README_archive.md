@@ -484,7 +484,7 @@ Mock pipeline at `experiments/v3_1_alpha/mock_pipeline.py` verifies that the sta
 
 ## License
 
-Copyright 2026 Nikolai Nedovodin (STARGA, Inc.). [License removed for anonymous review].
+Copyright 2026 STARGA, Inc. [License removed for anonymous review].
 
 ## Citation
 
