@@ -149,3 +149,29 @@ If rejected:
 ## Hadwiger 3D geometric proof reconstruction (2026-11-30)
 
 Status: planned, not started. Based on recent research (verify claims, revision and artifact rights before reproduction). Exploratory mathematical-method transfer only: investigate affine normalization and convex support-function representations for already defined information-geometric objects. Establish convexity and dimension first; compare normalized versus original metrics, invariance, extremal configurations and controlled limits. Use synthetic convex/nonconvex controls and reject unjustified geometry or spacetime claims. No Hadwiger implication for emergent physics, gravity or simulation. Preserve existing scientific priorities and falsifiability gates.
+
+## Deterministic sort and sum paths for the tier statistics (2026-12-01)
+
+Status: Proposed; implementation and validation pending.
+
+Based on recent research. Documentation only. No code of this section exists. No performance claim. The rails of `docs/deterministic_sort_tier_stats_2026-11-29.md` stay in force. The V12 scripts and `docs/preregistration_v3.md` do not change, and the V12 verdicts come from the locked numpy pipeline. The MIND path is a cross-check that runs after the V12 verdicts exist. It uses the same statistic definitions. This repository holds no timings. A result counts as the same on CPU (x86-64 and AArch64), GPU, TPU and NPU only with a run record for that substrate. A substrate with no run record has the state UNVERIFIED.
+
+### Tier statistics on the standard sort (2026-12-01)
+
+Status: Proposed; implementation and validation pending.
+
+It waits for a standard-library sort in the MIND compiler. The compiler roadmap has no public entry for that sort yet, so this section lists the needs of this repository.
+
+Owned work: a MIND cross-check program computes the three tier statistics of `experiments/v12_partition_invariant/run.py`. These are the Gini coefficient, the top-1% mass and the ratio of the top-1% mean to the bottom-50% mean. The Gini coefficient comes from one full sort of each array. The other two statistics come from a selection entry that needs only part of the order. The sort needs a float form with a stated NaN rule, 64-bit lengths and indices, and a selection entry. The NaN rule is the total order of the bit pattern. The sort reorders the values and changes no byte of any value. The statistic filter keeps only values of at least zero, so it removes NaN before the sort. The cross-check maps `-0.0` to `+0.0` before the sort. The comparison maps it on the numpy side too (pass criterion 1 of the sort note). The locked V12 script does not map it and does not change. The first slice is a fixture set and a comparison harness, with no model run.
+
+Acceptance: on each fixture, the sorted array has the same bytes as the numpy output after both sides map `-0.0` to `+0.0`. The fixtures hold the empty array, an array of equal values and a mix of `+0.0` and `-0.0`. They also hold subnormal values and infinities. A test build with a lowered length limit covers the code path for a length above the 32-bit limit. One planted changed byte in the sorted output fails the comparison (positive control). The selection results equal the entries of the full sort at the same ranks.
+
+### Deterministic sums under the float policy and the fixed fold tree (2026-12-01)
+
+Status: Proposed; implementation and validation pending.
+
+It follows the entries "Float fusion policy and bit-equal function versions (2026-12-01)" and "Value-deterministic parallel loops on native threads (2026-12-01)" of the compiler roadmap (2026-12-01).
+
+Owned work: the sums of the cross-check (the running sum, the total, the top-mass sum and the means) use the strict float path. The compiler emits no fused multiply-add unless the program calls the named fused operation, and no estimate instruction enters. A total is the fixed fold tree of the parallel value rule, which gives the bytes of the single-thread tree for each worker count. The running sum is the sequential left fold. The summation order differs from the numpy order, so the numpy comparison needs a stated tolerance.
+
+Acceptance: the MIND statistics have the same bytes on CPU (x86-64 and AArch64), GPU, TPU and NPU, each with a run record. Pass criterion 2 of the sort note asks for two hosts with different CPU architectures. That is the CPU minimum, and it stays in force. Each other substrate stays UNVERIFIED until a run record exists. A text fixes the tolerance of criterion 3 before the first comparison. The tolerance covers the difference in summation order. The statistics are equal for 1, 2, 3 and 4 workers and for a count above the number of leaves. A fold in completion order fails the test (positive control). Known fused and unfused test values give one result.
