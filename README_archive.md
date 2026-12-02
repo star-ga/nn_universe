@@ -1,6 +1,6 @@
 # FIM-Onsager Neural-Network Cosmology
 
-Computational + analytical validation of the Anonymous neural-network cosmology framework.
+Computational + analytical validation of the STARGA neural-network cosmology framework.
 
 ## Headline result (2026-04-24)
 
@@ -8,7 +8,7 @@ Computational + analytical validation of the Anonymous neural-network cosmology 
 
 **Real-data verification (V9.2)**: ResNet-18 trained 10 epochs on CIFAR-10 (81.4% test accuracy, 11.2M params) gives **T1/T3 = 778** (deep-sequential band confirmed), Gini=0.84, top-1% FIM mass = 47.8%. Same measurement protocol as the synthetic-task panel. The dichotomy is verified on a real benchmark with a real architecture, addressing the "synthetic-tasks-only" reviewer concern. The universality class is **deep layered sequential composition** — not neural networks, not learning, not optimisation. See `docs/v6_summary.md` *(removed)* (3-page handout) or [`docs/fim_tier_hierarchy_neurips2026.md`](docs/fim_tier_hierarchy_neurips2026.md) (full draft).
 
-> **Parent paper:** *"The Universe as a Self-Organizing Neural Network"* (Anonymous, 2026) — paper unavailable during anonymous review.
+> **Parent paper:** *"The Universe as a Self-Organizing Neural Network"* (Nedovodin, 2026).
 
 ## Roadmap
 
@@ -484,16 +484,16 @@ Mock pipeline at `experiments/v3_1_alpha/mock_pipeline.py` verifies that the sta
 
 ## License
 
-Copyright 2026 Anonymous. [License removed for anonymous review].
+Copyright 2026 Nikolai Nedovodin (STARGA, Inc.). [License removed for anonymous review].
 
 ## Citation
 
 ```bibtex
-@article{anonymous2026universe,
+@article{nedovodin2026universe,
   title={The Universe as a Self-Organizing Neural Network},
-  author={Anonymous},
+  author={Nedovodin, Nikolai},
   year={2026},
-  institution={Anonymous},
+  institution={STARGA, Inc.},
   note={V1.0 paper + V1.1/V1.2/V2.0/V2.1 extensions, V3.0/V3.1 recipe+predictions}
 }
 ```
