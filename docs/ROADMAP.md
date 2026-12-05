@@ -187,3 +187,10 @@ Status: PROPOSED / NOT_RUN — review intake. Based on recent research; verify s
 
 Public-safe mathematical feasibility only. Independently qualify public results about exotic smooth structures; distinguish homeomorphism, diffeomorphism, topology and smoothness, and Euclidean versus Lorentzian geometry. A closed smooth four-sphere has Euler characteristic 2 and cannot support an everywhere nondegenerate Lorentzian metric. Investigate whether a precisely defined emergent-manifold construction can select smooth structures and whether admissible local/punctured or other Lorentzian manifolds permit falsifiable invariant distinctions; compare standard and exotic cases only after existence, signature, global hypotheses and observables are established. No physical consequence follows from a topology proof alone. Preserve current null-cone, Fisher/information geometry and manuscript claim gates, reconcile any active branch locally and retain counterexamples; no private data or unpublished research detail.
 
+
+## Certified spectral and polynomial stability feasibility (2026-12-05)
+
+Status: PROPOSED / NOT_RUN — conditional review intake. Based on recent research. Verify source, rights, scope and actual transferable mathematics before adoption; external claims not admitted.
+
+Public-safe conditional research review: evaluate exact root-location and certified interval methods for finite-dimensional spectral or polynomial models only after their mathematical and physical assumptions are defined. Distinguish reciprocal symmetry, unit-circle zeros, spectral stability, coordinate dependence and physically observable dynamics. Require independently justified bridge, explicit approximation/convergence and multiplicity conditions, counterexamples and falsifiable predictions; no inference to classical RH, spacetime emergence or cosmology from finite-field zeta results. Preserve existing information-geometry, null-cone and scientific claim gates; worker reconciles active branch. No unpublished research details.
+
