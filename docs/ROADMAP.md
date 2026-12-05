@@ -180,3 +180,10 @@ Acceptance: the MIND statistics have the same bytes on CPU (x86-64 and AArch64),
 
 Status: BACKLOG / NOT_RUN — actionable queued work within existing scientific priorities. Based on recent research. Pin exact revision, scope, attribution and rights; independently audit reported results before use. Investigate only generic mathematical transfer of nested finite-dimensional spaces, isometric embeddings, cyclicity, controlled perturbations and strong versus norm operator convergence to already defined mathematical models. Establish uniform bounds, dense union and topology; test finite approximants with misleading limiting behavior, nonnormal operators and unsupported spectral claims. A counterexample to the invariant subspace problem supplies no physical law, emergent spacetime, quantum dynamics or evidence for simulation. Require separately justified model relevance and falsifiable predictions before any physical interpretation. Preserve existing priorities and avoid new infrastructure.
 
+
+## MCT — Emergent smooth geometry feasibility (2026-12-05)
+
+Status: PROPOSED / NOT_RUN — review intake. Based on recent research; verify source, rights and exact theorem scope before adoption. External claims not admitted.
+
+Public-safe mathematical feasibility only. Independently qualify public results about exotic smooth structures; distinguish homeomorphism, diffeomorphism, topology and smoothness, and Euclidean versus Lorentzian geometry. A closed smooth four-sphere has Euler characteristic 2 and cannot support an everywhere nondegenerate Lorentzian metric. Investigate whether a precisely defined emergent-manifold construction can select smooth structures and whether admissible local/punctured or other Lorentzian manifolds permit falsifiable invariant distinctions; compare standard and exotic cases only after existence, signature, global hypotheses and observables are established. No physical consequence follows from a topology proof alone. Preserve current null-cone, Fisher/information geometry and manuscript claim gates, reconcile any active branch locally and retain counterexamples; no private data or unpublished research detail.
+
