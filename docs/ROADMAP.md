@@ -189,3 +189,9 @@ Owned work: Primary scientific intake: independent reproduction of coarse-graine
 
 Acceptance: the source ensemble is reproduced within a preregistered uncertainty before any sweep; held-out dimension, signature and clock regimes; matched baselines. Exact canonical outputs have the same SHA-256 on CPU, GPU, TPU and NPU; a substrate with no run record is UNVERIFIED; stochastic results are qualified apart.
 
+
+### Spatial curvature characterization (2026-12-06, review proposal)
+
+Extend this existing scientific campaign after its source/rights G0, not a second spacetime program. Distinguish imposed hyperbolic spatial geometry, graph tree-likeness and independently emergent intrinsic curvature. Predeclare graph-distance growth, four-point Gromov delta (exact vs sampled, normalization), geodesic deviation, triangle angle defect, spectral dimension and finite-size controls; compare tree, random, degree-matched rewired, Euclidean, spherical and imposed hyperbolic baselines across heldout topology/scale. Audit hidden curvature/signature priors and estimator bias. Positive-definite hyperbolic intrinsic geometry and ambient Minkowski coordinates do not establish Lorentzian spacetime, gravity or simulation hypothesis; require separate derivation and falsifiable observable. Preserve existing submission freeze, active branch and METS gates.
+
+Status: PROPOSED / NOT_RUN; pending review fit and existing gates. Documentation only; no implementation, experiments, training, spend, publication or deployment authorized. Eligible new native work and tests Pure MIND; exact canonical outputs same SHA-256 on CPU, GPU, TPU and NPU where qualified, unrun targets UNVERIFIED. 
