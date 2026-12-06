@@ -189,3 +189,8 @@ Owned work: Primary scientific intake: independent reproduction of coarse-graine
 
 Acceptance: the source ensemble is reproduced within a preregistered uncertainty before any sweep; held-out dimension, signature and clock regimes; matched baselines. Exact canonical outputs have the same SHA-256 on CPU, GPU, TPU and NPU; a substrate with no run record is UNVERIFIED; stochastic results are qualified apart.
 
+## Accelerator execution qualification (2026-12-06)
+
+Status: BACKLOG / NOT_RUN. Qualify heterogeneous neural computation using fixed topology, inputs, seeds and numerical contracts; compare device placement against independent CPU oracle, measure transfer overhead and preserve explicit unsupported status.
+
+Acceptance: merge overlap with existing contracts; independent reference, negative controls, distinct offline/emulated/physical results, pinned configuration and reproducible output. Fail closed on unsupported capabilities or unsafe conditions. Pure MIND where supported, explicit platform/compiler blockers. No implementation, hardware access, spend or deployment authorized by this entry.
