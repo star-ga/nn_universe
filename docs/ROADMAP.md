@@ -200,3 +200,11 @@ Acceptance: merge overlap with existing contracts; independent reference, negati
 - [ ] Investigate tensor-network contraction and geometry for simulation workloads, comparing exact versus approximate compression and preserving preregistered falsification criteria; no physical inference from arithmetic exponents.
 - [ ] Review the constructive 9/4 upper bound, the claimed matching lower bound, the polynomial-packing construction and the tensor spectrum geometry (recent research). Pin sources and separate checked lemmas from claims.
 - [ ] Gate adoption on exact-domain correctness, arithmetic model/field assumptions, numerical stability where applicable, measured resource costs and reproducible evidence. The claimed bound concerns formal exact dense square arithmetic circuits, not measured hardware time or all workloads. No production change or universal speedup is implied; retain baseline and reject regressions.
+
+## Equivariant and hierarchical relational architectures (2026-12-08)
+
+Status: Proposed research for later review; implementation and validation pending. Default off; existing acceptance gates and roadmap priorities remain unchanged.
+
+Study G-equivariant layers for justified domain symmetries, generator-tied weights, sparse representation actions, invariant readouts and hierarchical hypergraph message passing. Compare matched parameter/compute/data budgets, equivariance error, generalization, stability and ablations against ordinary graph/transformer layers; start with small groups. No assumption that sporadic group structure is a neural architecture.
+
+Acceptance: bounded fixtures, independently checked correctness, deterministic canonical outputs on each actually tested supported backend, matched baselines and reported negative results; no performance or novelty claim without evidence. Review existing implementation and dependencies before assigning work.
