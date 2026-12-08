@@ -194,3 +194,9 @@ Acceptance: the source ensemble is reproduced within a preregistered uncertainty
 Status: BACKLOG / NOT_RUN. Qualify heterogeneous neural computation using fixed topology, inputs, seeds and numerical contracts; compare device placement against independent CPU oracle, measure transfer overhead and preserve explicit unsupported status.
 
 Acceptance: merge overlap with existing contracts; independent reference, negative controls, distinct offline/emulated/physical results, pinned configuration and reproducible output. Fail closed on unsupported capabilities or unsafe conditions. Pure MIND where supported, explicit platform/compiler blockers. No implementation, hardware access, spend or deployment authorized by this entry.
+
+## CCTG — Computational Complexity and Tensor Geometry (research review, 2026-12-08)
+
+- [ ] Investigate tensor-network contraction and geometry for simulation workloads, comparing exact versus approximate compression and preserving preregistered falsification criteria; no physical inference from arithmetic exponents.
+- [ ] Review the constructive 9/4 upper bound, the claimed matching lower bound, the polynomial-packing construction and the tensor spectrum geometry (recent research). Pin sources and separate checked lemmas from claims.
+- [ ] Gate adoption on exact-domain correctness, arithmetic model/field assumptions, numerical stability where applicable, measured resource costs and reproducible evidence. The claimed bound concerns formal exact dense square arithmetic circuits, not measured hardware time or all workloads. No production change or universal speedup is implied; retain baseline and reject regressions.
