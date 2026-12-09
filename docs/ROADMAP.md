@@ -103,7 +103,7 @@ If rejected:
 | Formal Hanin–Nica extension theorem to attention/SSM/residual (V12 item 7) | Theorist collaboration after acceptance | Separate paper, ~6 months |
 | Multiplicative-chaos framing of the depth cascade | Reading item; feeds the row above | Unscheduled |
 | Reparameterization invariance of the tier hierarchy — see [docs/reparameterization_invariance_2026-08-31.md](reparameterization_invariance_2026-08-31.md) | Open falsifier; ~4-6 h CPU for the decisive toy case | Unscheduled |
-| Tier statistics on a deterministic MIND sort (`std/sort`): one sort per FIM array, selection for top-1% mass and T1/T3, the same bits on every CPU, GPU, TPU and NPU host — see [docs/deterministic_sort_tier_stats_2026-11-29.md](deterministic_sort_tier_stats_2026-11-29.md) | Waits on MIND `std/sort` (float keys, 64-bit lengths, selection). Cross-check only, after the V12 verdicts; the V12 scripts stay locked | Unscheduled |
+| Tier statistics on a deterministic MIND sort (`std/sort`): one sort per FIM array, selection for top-1% mass and T1/T3, the same bits on CPU, GPU, TPU and NPU, each with a run record; a substrate with no run record is UNVERIFIED — see [docs/deterministic_sort_tier_stats_2026-11-29.md](deterministic_sort_tier_stats_2026-11-29.md) | Waits on MIND `std/sort` (float keys, 64-bit lengths, selection). Cross-check only, after the V12 verdicts; the V12 scripts stay locked | Unscheduled |
 | 4D + Lorentz-signature spacetime emergence | Parent framework, open theoretical question | Indefinite |
 | Real α-drift on UVES + HIRES + SDSS DR18 | Already in `docs/preregistration_v2.md` §2.C | Separate cosmology paper |
 
@@ -146,10 +146,6 @@ If rejected:
 3. **Work outside V12** has its own roadmap (for example `docs/preregistration_v2.md` for cosmology-side work, and the mind-mem repository for memory-system work).
 4. Pre-submission rigor review notes are stored locally only; this public repo carries the locked predictions + falsifiers (`docs/preregistration_v3.md`), not the review correspondence.
 
-## Hadwiger 3D geometric proof reconstruction (2026-11-30)
-
-Status: planned, not started. Based on recent research (verify claims, revision and artifact rights before reproduction). Exploratory mathematical-method transfer only: investigate affine normalization and convex support-function representations for already defined information-geometric objects. Establish convexity and dimension first; compare normalized versus original metrics, invariance, extremal configurations and controlled limits. Use synthetic convex/nonconvex controls and reject unjustified geometry or spacetime claims. No Hadwiger implication for emergent physics, gravity or simulation. Preserve existing scientific priorities and falsifiability gates.
-
 ## Deterministic sort and sum paths for the tier statistics (2026-12-01)
 
 Status: Proposed; implementation and validation pending.
@@ -176,10 +172,6 @@ Owned work: the sums of the cross-check (the running sum, the total, the top-mas
 
 Acceptance: the MIND statistics have the same bytes on CPU (x86-64 and AArch64), GPU, TPU and NPU, each with a run record. Pass criterion 2 of the sort note asks for two hosts with different CPU architectures. That is the CPU minimum, and it stays in force. Each other substrate stays UNVERIFIED until a run record exists. A text fixes the tolerance of criterion 3 before the first comparison. The tolerance covers the difference in summation order. The statistics are equal for 1, 2, 3 and 4 workers and for a count above the number of leaves. A fold in completion order fails the test (positive control). Known fused and unfused test values give one result.
 
-## Invariant subspace operator-construction research (2026-12-02)
-
-Status: BACKLOG / NOT_RUN — actionable queued work within existing scientific priorities. Based on recent research. Pin exact revision, scope, attribution and rights; independently audit reported results before use. Investigate only generic mathematical transfer of nested finite-dimensional spaces, isometric embeddings, cyclicity, controlled perturbations and strong versus norm operator convergence to already defined mathematical models. Establish uniform bounds, dense union and topology; test finite approximants with misleading limiting behavior, nonnormal operators and unsupported spectral claims. A counterexample to the invariant subspace problem supplies no physical law, emergent spacetime, quantum dynamics or evidence for simulation. Require separately justified model relevance and falsifiable predictions before any physical interpretation. Preserve existing priorities and avoid new infrastructure.
-
 
 ## Relational time and emergent metric signature research (2026-12-05)
 
@@ -189,22 +181,3 @@ Owned work: Primary scientific intake: independent reproduction of coarse-graine
 
 Acceptance: the source ensemble is reproduced within a preregistered uncertainty before any sweep; held-out dimension, signature and clock regimes; matched baselines. Exact canonical outputs have the same SHA-256 on CPU, GPU, TPU and NPU; a substrate with no run record is UNVERIFIED; stochastic results are qualified apart.
 
-## Accelerator execution qualification (2026-12-06)
-
-Status: BACKLOG / NOT_RUN. Qualify heterogeneous neural computation using fixed topology, inputs, seeds and numerical contracts; compare device placement against independent CPU oracle, measure transfer overhead and preserve explicit unsupported status.
-
-Acceptance: merge overlap with existing contracts; independent reference, negative controls, distinct offline/emulated/physical results, pinned configuration and reproducible output. Fail closed on unsupported capabilities or unsafe conditions. Pure MIND where supported, explicit platform/compiler blockers. No implementation, hardware access, spend or deployment authorized by this entry.
-
-## CCTG — Computational Complexity and Tensor Geometry (research review, 2026-12-08)
-
-- [ ] Investigate tensor-network contraction and geometry for simulation workloads, comparing exact versus approximate compression and preserving preregistered falsification criteria; no physical inference from arithmetic exponents.
-- [ ] Review the constructive 9/4 upper bound, the claimed matching lower bound, the polynomial-packing construction and the tensor spectrum geometry (recent research). Pin sources and separate checked lemmas from claims.
-- [ ] Gate adoption on exact-domain correctness, arithmetic model/field assumptions, numerical stability where applicable, measured resource costs and reproducible evidence. The claimed bound concerns formal exact dense square arithmetic circuits, not measured hardware time or all workloads. No production change or universal speedup is implied; retain baseline and reject regressions.
-
-## Equivariant and hierarchical relational architectures (2026-12-08)
-
-Status: Proposed research for later review; implementation and validation pending. Default off; existing acceptance gates and roadmap priorities remain unchanged.
-
-Study G-equivariant layers for justified domain symmetries, generator-tied weights, sparse representation actions, invariant readouts and hierarchical hypergraph message passing. Compare matched parameter/compute/data budgets, equivariance error, generalization, stability and ablations against ordinary graph/transformer layers; start with small groups. No assumption that sporadic group structure is a neural architecture.
-
-Acceptance: bounded fixtures, independently checked correctness, deterministic canonical outputs on each actually tested supported backend, matched baselines and reported negative results; no performance or novelty claim without evidence. Review existing implementation and dependencies before assigning work.

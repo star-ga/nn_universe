@@ -19,9 +19,7 @@ pattern.
 
 ## What a MIND path gives
 
-1. **The same bits on every CPU, GPU, TPU and NPU host.** A sort is exact, but the sums after it are float
-   sums, and their order changes with the numeric library and the CPU. MIND fixes the
-   sort and the summation order, so a re-run on different hardware gives the same bits.
+1. **The same bits on CPU, GPU, TPU and NPU, each with a run record.** A sort is exact, but the sums after it are float sums, and their order changes with the numeric library and the CPU. MIND fixes the sort and the summation order. A substrate with no run record is unverified.
 2. **One sort per array instead of three,** plus a selection path for top-1% mass and T1/T3.
 3. **A large real user for MIND `std/sort`.** The V12 language models have billions of
    parameters, so one FIM diagonal can have more than 2^32 entries.
@@ -46,7 +44,7 @@ pattern.
 - Pass criteria, fixed before the first comparison:
   1. On the same input, the MIND sorted array is byte-identical to the `np.sort` output
      (both sides map `-0.0` to `+0.0` first).
-  2. The MIND statistics are bit-identical on at least two hosts with different CPU
-     architectures.
+  2. The MIND statistics are bit-identical on CPU (two architectures), GPU, TPU and NPU,
+     each with a run record. A substrate with no run record is UNVERIFIED.
   3. The MIND statistics agree with the numpy float64 values within a stated tolerance.
 - This public repository holds no timings and no comparisons with other languages.
