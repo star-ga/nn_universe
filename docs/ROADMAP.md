@@ -188,3 +188,11 @@ Status: BACKLOG / NOT_RUN. Documentation-only proposal for later independent rev
 Do not alter the frozen FIM/Onsager cosmology protocol or claim physical validation from sparse representation. After current preregistered work, consider sparse fields and multiresolution approximations on synthetic systems with known solutions. Compare with dense reference, conservation/error metrics, active-set sensitivity, discretization convergence and matched compute; distinguish numerical approximation from a model's physical predictions.
 
 Acceptance: pin exact source, numeric profile and inputs; use independent references and positive/negative controls; compare matched correctness, work, memory, end-to-end latency and failure/refusal behavior as applicable. Report actual measured substrates and scope, not projected parity or novelty; unrun targets UNVERIFIED.
+
+
+## GCV — Geometric Complexity and Verification (2026-12-09)
+
+Status: BACKLOG / NOT_RUN; deferred applicability review within existing research gates and roadmap-fit decisions.
+
+- GCV-10: deferred mathematical-method review of Hopf S1 bundles, holonomy, group averaging and compact state spaces, only for explicit candidate information-geometry structures with defined observables. Verify symmetry, topology, gauge invariance, independent numerical and analytic references and falsification conditions. A SAT encoding or compactness theorem supplies no evidence that spacetime, gravity or physical constants emerge.
+- Acceptance: independently checked mathematical premises, precise domain and cost model, positive and negative controls, explicit unsupported obligations and reproducible evidence. No transfer of an unverified P = NP claim. New implementation/tests exclusively Pure MIND where supported; record missing compiler prerequisites. No implementation, proof promotion, deployment, spend or release change authorized.
