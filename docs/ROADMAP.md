@@ -181,3 +181,10 @@ Owned work: Primary scientific intake: independent reproduction of coarse-graine
 
 Acceptance: the source ensemble is reproduced within a preregistered uncertainty before any sweep; held-out dimension, signature and clock regimes; matched baselines. Exact canonical outputs have the same SHA-256 on CPU, GPU, TPU and NPU; a substrate with no run record is UNVERIFIED; stochastic results are qualified apart.
 
+## Sparse multiresolution scientific model experiments (2026-12-09)
+
+Status: BACKLOG / NOT_RUN. Documentation-only proposal for later independent review; default off. Existing ownership, holds, release gates and priorities prevail. Reuse qualified components before adding interfaces; no implementation authorized.
+
+Do not alter the frozen FIM/Onsager cosmology protocol or claim physical validation from sparse representation. After current preregistered work, consider sparse fields and multiresolution approximations on synthetic systems with known solutions. Compare with dense reference, conservation/error metrics, active-set sensitivity, discretization convergence and matched compute; distinguish numerical approximation from a model's physical predictions.
+
+Acceptance: pin exact source, numeric profile and inputs; use independent references and positive/negative controls; compare matched correctness, work, memory, end-to-end latency and failure/refusal behavior as applicable. Report actual measured substrates and scope, not projected parity or novelty; unrun targets UNVERIFIED.
