@@ -106,6 +106,7 @@ If rejected:
 | Tier statistics on a deterministic MIND sort (`std/sort`): one sort per FIM array, selection for top-1% mass and T1/T3, the same bits on CPU, GPU, TPU and NPU, each with a run record; a substrate with no run record is UNVERIFIED — see [docs/deterministic_sort_tier_stats_2026-11-29.md](deterministic_sort_tier_stats_2026-11-29.md) | Waits on MIND `std/sort` (float keys, 64-bit lengths, selection). Cross-check only, after the V12 verdicts; the V12 scripts stay locked | Unscheduled |
 | 4D + Lorentz-signature spacetime emergence | Parent framework, open theoretical question | Indefinite |
 | Real α-drift on UVES + HIRES + SDSS DR18 | Already in `docs/preregistration_v2.md` §2.C | Separate cosmology paper |
+| Oscillatory control systems for the information-matrix analysis: a damped wave recurrence and a diffusion recurrence as a matched pair of synthetic systems. A separate preregistration fixes the parameterized system, an explicit statistical likelihood, differentiable observables, the definition of the information matrix, the parameter count, the depth and the recurrence length, matched randomization and the control systems. It keeps the recurrent evolution of one operator apart from a deep layered computation. A spectral resemblance supports no cosmological and no universality statement. The frozen V12, FIM, Onsager and cosmology protocols and `docs/preregistration_v3.md` do not change | Deferred; NOT_RUN; no execution before the frozen gates permit it | Unscheduled |
 
 ---
 
