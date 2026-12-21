@@ -66,10 +66,12 @@ def fim_diagonal_lm(model, tokenizer, n_probes: int, seed: int, device: str):
         # Accumulate g^2 into flat CPU buffer
         offset = 0
         for p in model.parameters():
-            if p.grad is not None:
-                n = p.numel()
-                fim_acc[offset:offset + n] += (p.grad.detach() ** 2).flatten().to("cpu", dtype=torch.float32)
-                offset += n
+            if not p.requires_grad:
+                continue
+            n = p.numel()
+            if p.grad is not None:  # square in fp32: fp16 g^2 underflows below 6e-8
+                fim_acc[offset:offset + n] += (p.grad.detach().float() ** 2).flatten().to("cpu")
+            offset += n
 
         if i in snapshot_at:
             fim_arr = (fim_acc / i).numpy().astype(np.float64)

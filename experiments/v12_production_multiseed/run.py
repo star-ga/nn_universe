@@ -39,7 +39,7 @@ MODEL_REGISTRY = {
     "vit_l_16": {
         "loader": "torchvision",
         "name":   "vit_l_16",
-        "pretrained_url": "imagenet1k_swag_e2e_v1",
+        "pretrained_url": "imagenet1k_swag_linear_v1",  # the V9.7 checkpoint; 224 px input (E2E_V1 needs 512 px)
         "n_params_expected": 304_326_632,
         "probe_distribution": "imagenet_val_subset",
     },
@@ -83,7 +83,7 @@ def _accumulate_fim_diagonal(model, probe_iter, device, n_probes=200, dtype=torc
         for n, p in model.named_parameters():
             if p.grad is not None:
                 # accumulate g^2 to CPU FP32
-                fim_acc[n] += (p.grad.detach() ** 2).to("cpu", dtype=torch.float32)
+                fim_acc[n] += (p.grad.detach().float() ** 2).to("cpu")  # fp32 square: fp16 g^2 underflows
         if (i + 1) % 50 == 0:
             print(f"  probe {i+1}/{n_probes}", flush=True)
 
@@ -166,14 +166,12 @@ def main():
     np.save(args.raw_fim_out, fim.astype(np.float32))
 
     # Stats
-    from .run import gini, effective_rank, top_k_mass, t1_t3  # type: ignore  # noqa
-    # NB: relative-import bypass when called as script
-    if not hasattr(gini, "__call__"):
-        import importlib.util
-        spec = importlib.util.spec_from_file_location(
-            "pi_run", Path(__file__).parent.parent / "v12_partition_invariant" / "run.py")
-        pi = importlib.util.module_from_spec(spec); spec.loader.exec_module(pi)
-        gini, effective_rank, top_k_mass, t1_t3 = pi.gini, pi.effective_rank, pi.top_k_mass, pi.t1_t3
+    # Shared statistics of item 1, loaded by file path (this file runs as a script, not a package)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "pi_run", Path(__file__).parent.parent / "v12_partition_invariant" / "run.py")
+    pi = importlib.util.module_from_spec(spec); spec.loader.exec_module(pi)
+    gini, effective_rank, top_k_mass, t1_t3 = pi.gini, pi.effective_rank, pi.top_k_mass, pi.t1_t3
 
     summary = {
         "substrate":          args.substrate,

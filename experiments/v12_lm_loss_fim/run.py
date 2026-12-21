@@ -188,10 +188,12 @@ def fim_diagonal_lm_loss(model, probes, device, n_probes=200):
         out.loss.backward()
         offset = 0
         for p in model.parameters():
-            if p.requires_grad and p.grad is not None:
-                n = p.numel()
-                fim_acc[offset:offset + n] += (p.grad.detach() ** 2).flatten().to("cpu", dtype=torch.float32)
-                offset += n
+            if not p.requires_grad:
+                continue
+            n = p.numel()
+            if p.grad is not None:  # an unrouted MoE expert has no grad: keep its slot, add zero
+                fim_acc[offset:offset + n] += (p.grad.detach().float() ** 2).flatten().to("cpu")
+            offset += n
         if (i + 1) % 50 == 0:
             print(f"  probe {i+1}/{n_probes}", flush=True)
 
