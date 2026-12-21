@@ -235,3 +235,12 @@ Status: BACKLOG / NOT_RUN; deferred source and feasibility review, within existi
 - Deferred Stage 3 theoretical review only, preserving frozen V12/FIM/Onsager and cosmology protocols: assess whether a separately constructed arithmetic spectral operator admits a mathematically specified mapping to candidate neural substrate dynamics, symmetries or effective geometry. Require explicit domain, observable, units, map, null model and differentiating physical prediction. GUE agreement, spectral match or even an RH proof is not evidence that primes govern physical reality. Reuse existing information geometry and recursive model research; no new physics campaign.
 - Source: recent research. Pin exact manuscripts, statements, revisions, rights and dependencies before reuse. Reported finite spectral convergence is not a proved global limit; an ODE for xi is not automatically a self-adjoint spectral realization.
 - Acceptance: exact mathematical scope/domain, independent reference, falsifiers, multiplicity and error/limit controls as applicable, complete resource cost, reproducible evidence, explicit open obligations. Pure MIND for eligible new canonical owned implementations/tests. No change to current priorities, proof status, implementation authorization, spending, training, deployment or release.
+
+
+## Observable histories and minimum predictive memory (2026-12-21)
+
+P1 review proposal · BACKLOG / NOT_RUN. Existing priorities and approval gates remain in force.
+
+For a finite deterministic toy system, freeze the allowed interventions, observation map and prediction horizon. Partition reachable histories by their outputs under every allowed future input sequence through that horizon. If K histories are pairwise distinguishable, an exact deterministic predictor with no external history needs at least K internal states. Supply a separating continuation for each pair.
+
+Start with four candidate rules, two indistinguishable under passive observation. Add one probe and recompute the partition. Report rule identification separately from predictor state count. For a communication claim, specify the cut and all shared information. Keep noisy observations and extrapolation to physical systems outside the result unless separately justified. This is a proposed falsification test, with no change to empirical results.
