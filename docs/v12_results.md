@@ -86,7 +86,7 @@ T1/T3 = 1.1802 (maximum over seeds 0–4; all five agree to 4 digits). Predictio
 
 Locked pipeline (`decision_rules.py`, unchanged): **PASS_ALL** (5 pass, 0 fail, 0 not run).
 
-Against the preregistration text: item 1 NOT RUN; item 2 PASS ON MEASURED SUBSET; item 3 PASS; item 4 FAIL; item 5 PASS. No measured result met a preregistered falsifier. The locked PASS for item 1 is not evidence (see item 1). The preregistered overall rule needs all five items; it cannot give PASS_ALL while item 1 and the two large item-2 models are not measured.
+Against the preregistration text: item 1 NOT RUN; item 2 PASS ON MEASURED SUBSET; item 3 PASS; item 4 FAIL; item 5 PASS. Item 4 meets its preregistered falsifier: at n = 200, T1/T3 differs from the n = 1600 value by more than 5 %; T1/T3 still falls as n grows, so the 200-probe convention is not converged at 2.8B parameters for this probe set. The locked code reports PASS for item 4 because it also accepts "stable by n = 400"; the preregistration text governs, so the locked PASS_ALL overstates the result. No other measured item met its falsifier. The locked PASS for item 1 is not evidence (see item 1). The preregistered overall rule needs all five items; it cannot give PASS_ALL while item 1 and the two large item-2 models are not measured.
 
 ## What these results do not show
 
