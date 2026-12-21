@@ -1,0 +1,21 @@
+{
+  "substrate": "mamba_790m_pile_loss",
+  "seed": 2,
+  "model_id": "state-spaces/mamba-790m-hf",
+  "quantization": "fp16",
+  "loss_type": "next_token_cross_entropy",
+  "probe_distribution": "pile_val_local_cache",
+  "n_params": 793204224,
+  "n_probes": 200,
+  "load_time_s": 2.9,
+  "fim_compute_time_s": 3135.7,
+  "t1_t3": 9427.80592035942,
+  "log10_t1_t3": 3.9744106336120955,
+  "gini": 0.9834505889061114,
+  "effective_rank_n": 6.392004063086338e-07,
+  "top_1pct_mass": 0.9609950966608614,
+  "raw_fim_path": "/workspace/v12/results/mamba_790m_pile_loss_seed2_item2_raw_fim.npy",
+  "schema_version": "v12.1",
+  "predicted": "T_1/T_3 > 100, ~0.3-1 dex lower than Gaussian-probe V11.x",
+  "falsifier": "T_1/T_3 < 100 under real-LM-loss probes"
+}

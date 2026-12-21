@@ -1,0 +1,33 @@
+{
+  "overall_verdict": "PASS_ALL",
+  "n_pass": 5,
+  "n_fail": 0,
+  "n_not_run_or_insufficient": 0,
+  "items": {
+    "item_1_partition_invariant": {
+      "verdict": "PASS",
+      "n_consistent": 8,
+      "n_total": 9,
+      "ratio": 0.8888888888888888
+    },
+    "item_2_lm_loss_fim": {
+      "verdict": "PASS",
+      "n_substrates": 3,
+      "fails": []
+    },
+    "item_3_production_multiseed": {
+      "verdict": "PASS",
+      "n_substrates_checked": 4,
+      "fails": []
+    },
+    "item_4_probe_convergence": {
+      "verdict": "PASS",
+      "n_models": 1,
+      "fails": []
+    },
+    "item_5_nondeep_control": {
+      "verdict": "PASS",
+      "t1_t3_max": 1.180175765263883
+    }
+  }
+}
