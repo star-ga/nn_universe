@@ -1,0 +1,18 @@
+{
+  "substrate": "rff_kernel_ridge_300m",
+  "seed": 1,
+  "n_params": 300000000,
+  "n_probes": 200,
+  "elapsed_s": 4722.7,
+  "t1_t3": 1.180175765263883,
+  "log10_t1_t3": 0.07194669222110434,
+  "gini": 0.028213988053893448,
+  "effective_rank_n": 0.997506256845134,
+  "top_1pct_mass": 0.011330779736434708,
+  "raw_fim_path": "/workspace/v12/results/rff_kernel_ridge_300m_seed1_item5_raw_fim.npy",
+  "param_match_note": "300M params = ViT-L/16 (304M) parameter-matched control; shallow non-deep architecture",
+  "predicted_t1_t3": "< 6 (matching V4.5 shallow learners)",
+  "predicted_band": "rest (T_1/T_3 < 100)",
+  "falsifier": "T_1/T_3 > 100 falsifies the depth + sequential composition primitive hypothesis",
+  "schema_version": "v12.1"
+}

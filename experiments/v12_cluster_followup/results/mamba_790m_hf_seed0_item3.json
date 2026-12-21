@@ -1,0 +1,16 @@
+{
+  "substrate": "mamba_790m_hf",
+  "seed": 0,
+  "model_name": "state-spaces/mamba-790m-hf",
+  "probe_distribution": "gaussian_text",
+  "n_params": 793204224,
+  "n_probes": 200,
+  "elapsed_s": 859.2,
+  "t1_t3": 2012158.5579088258,
+  "log10_t1_t3": 6.303662200097449,
+  "gini": 0.9998573069061029,
+  "effective_rank_n": 4.0212507933587435e-08,
+  "top_1pct_mass": 0.9994356105755896,
+  "raw_fim_path": "/workspace/v12/results/mamba_790m_hf_seed0_item3_raw_fim.npy",
+  "schema_version": "v12.1"
+}

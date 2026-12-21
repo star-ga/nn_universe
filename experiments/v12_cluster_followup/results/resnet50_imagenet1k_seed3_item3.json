@@ -1,0 +1,16 @@
+{
+  "substrate": "resnet50_imagenet1k",
+  "seed": 3,
+  "model_name": "resnet50",
+  "probe_distribution": "gaussian_fallback",
+  "n_params": 25557032,
+  "n_probes": 200,
+  "elapsed_s": 41.7,
+  "t1_t3": 27486507.176570155,
+  "log10_t1_t3": 7.439119555764967,
+  "gini": 0.9866253674333423,
+  "effective_rank_n": 0.0004260625032583601,
+  "top_1pct_mass": 0.8302545180520106,
+  "raw_fim_path": "/workspace/v12/results/resnet50_imagenet1k_seed3_item3_raw_fim.npy",
+  "schema_version": "v12.1"
+}

@@ -12,11 +12,14 @@
   "started": 1797832314.826139
  },
  "pythia14b_pile_loss_seed2_item2": {
-  "state": "running",
-  "started": 1797833487.5118108
+  "state": "done",
+  "rc": 0,
+  "wall_s": 1232.9,
+  "started": 1797833487.5117984
  },
  "pythia28b_pile_loss_seed0_item2": {
-  "state": "queued"
+  "state": "running",
+  "started": 1797837065.7735937
  },
  "pythia28b_pile_loss_seed1_item2": {
   "state": "queued"
@@ -25,14 +28,20 @@
   "state": "queued"
  },
  "mamba_790m_pile_loss_seed0_item2": {
-  "state": "running",
-  "started": 1797832364.929101
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4700.8,
+  "started": 1797832364.9290943
  },
  "mamba_790m_pile_loss_seed1_item2": {
-  "state": "queued"
+  "state": "failed",
+  "rc": 1,
+  "wall_s": 20.0,
+  "started": 1797836995.6094072
  },
  "mamba_790m_pile_loss_seed2_item2": {
-  "state": "queued"
+  "state": "running",
+  "started": 1797837015.6537857
  },
  "olmoe_1b7b_pile_loss_seed0_item2": {
   "state": "failed",
@@ -51,35 +60,64 @@
   "rc": "ram_exceeds_pod"
  },
  "resnet50_imagenet1k_seed0_item3": {
-  "state": "running",
-  "started": 1797833507.5661812
+  "state": "done",
+  "rc": 0,
+  "wall_s": 50.1,
+  "started": 1797833507.5661721
  },
  "resnet50_imagenet1k_seed1_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 60.1,
+  "started": 1797833557.7006636
  },
  "resnet50_imagenet1k_seed2_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 50.1,
+  "started": 1797833617.8386774
  },
  "resnet50_imagenet1k_seed3_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 50.1,
+  "started": 1797833667.9569304
  },
  "resnet50_imagenet1k_seed4_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 20.0,
+  "started": 1797833718.0550325
  },
  "vit_l_16_seed0_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 180.4,
+  "started": 1797833738.103085
  },
  "vit_l_16_seed1_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 160.3,
+  "started": 1797833918.5361075
  },
  "vit_l_16_seed2_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 170.4,
+  "started": 1797834078.8804502
  },
  "vit_l_16_seed3_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 260.6,
+  "started": 1797834249.2828448
  },
  "vit_l_16_seed4_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 200.5,
+  "started": 1797834509.881676
  },
  "gpt2_large_seed0_item3": {
   "state": "failed",
@@ -102,41 +140,64 @@
   "rc": "prefetch"
  },
  "mamba_790m_hf_seed0_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 972.1,
+  "started": 1797834710.3913364
  },
  "mamba_790m_hf_seed1_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 972.1,
+  "started": 1797834720.4157305
  },
  "mamba_790m_hf_seed2_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 992.5,
+  "started": 1797835682.5594993
  },
  "mamba_790m_hf_seed3_item3": {
-  "state": "queued"
+  "state": "done",
+  "rc": 0,
+  "wall_s": 992.5,
+  "started": 1797835692.584075
  },
  "mamba_790m_hf_seed4_item3": {
-  "state": "queued"
+  "state": "running",
+  "started": 1797836675.1019251
  },
  "pythia28b_probe_sweep_seed42_item4": {
   "state": "queued"
  },
  "rff_kernel_ridge_300m_seed0_item5": {
-  "state": "running",
-  "started": 1797832294.8028865
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4760.9,
+  "started": 1797832294.8028843
  },
  "rff_kernel_ridge_300m_seed1_item5": {
-  "state": "running",
-  "started": 1797832294.804179
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4781.0,
+  "started": 1797832294.8041766
  },
  "rff_kernel_ridge_300m_seed2_item5": {
-  "state": "running",
-  "started": 1797832294.8048413
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4700.8,
+  "started": 1797832294.8048398
  },
  "rff_kernel_ridge_300m_seed3_item5": {
-  "state": "running",
-  "started": 1797832294.8056626
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4781.0,
+  "started": 1797832294.8056614
  },
  "rff_kernel_ridge_300m_seed4_item5": {
-  "state": "running",
-  "started": 1797832294.8062909
+  "state": "done",
+  "rc": 0,
+  "wall_s": 4771.0,
+  "started": 1797832294.8062897
  }
 }

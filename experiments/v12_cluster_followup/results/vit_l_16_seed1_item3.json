@@ -1,0 +1,16 @@
+{
+  "substrate": "vit_l_16",
+  "seed": 1,
+  "model_name": "vit_l_16",
+  "probe_distribution": "gaussian_fallback",
+  "n_params": 304326632,
+  "n_probes": 200,
+  "elapsed_s": 114.7,
+  "t1_t3": 1480.4386863739232,
+  "log10_t1_t3": 3.1703904254228004,
+  "gini": 0.8633122473445491,
+  "effective_rank_n": 0.0009485375466698256,
+  "top_1pct_mass": 0.5258883474481852,
+  "raw_fim_path": "/workspace/v12/results/vit_l_16_seed1_item3_raw_fim.npy",
+  "schema_version": "v12.1"
+}
