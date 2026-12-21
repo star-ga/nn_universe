@@ -226,6 +226,8 @@ Status: BACKLOG / NOT_RUN; deferred feasibility review within existing ownership
 - Acceptance: frozen mathematical model, independent reference and negative controls, matched cost, explicit confounders, bounded deterministic replay where applicable and separate stochastic uncertainty. Pure MIND for eligible new owned canonical implementations/tests; record missing compiler capabilities. No change to current priorities, scientific flags, implementation authorization, spending, training, deployment or release.
 
 
+**Finite reference case for blind structure discovery (2026-12-20, proposed, NOT_RUN).** For the existing Stage 3 finite-model comparison, enumerate all four rules on bits (x,h) with x' either x or x XOR h and h' either h or 0. Reveal only x. Reset to (0,0) before each trial. Without intervention all four predict the same trace. With a single permitted flip of h before the first update, the observations at times 0,1,2 are 000 for both x'=x rules, 010 for XOR with retained h, and 011 for XOR with cleared h. Require the observer to return the full compatible class, including both indistinguishable rules for 000. Check all 16 rule/state transitions via an independent truth table before freezing the fixture. These are analytic expectations for the specified observation protocol. Keep the existing prerequisites and all frozen experiments unchanged.
+
 ## Arithmetic spectral dynamics — operator research intake (2026-12-13)
 
 Status: BACKLOG / NOT_RUN; deferred source and feasibility review, within existing ownership, fit decisions and verification gates.
