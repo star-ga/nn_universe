@@ -1,0 +1,18 @@
+{
+  "substrate": "random_matrix_GOE",
+  "seed": 0,
+  "n_params": 3003,
+  "n_probes": 200,
+  "elapsed_s": 8.8,
+  "t1_t3": 55.927353803540775,
+  "gini": 0.6313420712272171,
+  "effective_rank": 1009.8882951279471,
+  "effective_rank_n": 0.33629313857074494,
+  "top_1pct_mass": 0.0857315406343636,
+  "raw_fim_path": "experiments/v12_cluster_followup/results/random_matrix_GOE_seed0_item1_raw_fim.npy",
+  "fim_min": 5.6669658184569676e-11,
+  "fim_max": 0.006098816930564909,
+  "fim_mean": 0.00033300033300033273,
+  "fim_nonzero_frac": 1.0,
+  "schema_version": "v12.1"
+}

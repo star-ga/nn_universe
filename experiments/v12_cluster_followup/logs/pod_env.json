@@ -1,0 +1,17 @@
+{
+  "gpu_nvidia_smi": "NVIDIA H100 80GB HBM3, 595.112.07, 81559 MiB, 00000000:BA:00.0",
+  "torch": "2.8.0+cu128",
+  "torch_cuda": "12.8",
+  "cudnn": 91002,
+  "torchvision": "0.23.0+cu128",
+  "transformers": "5.3.0",
+  "numpy": "2.1.2",
+  "python": "3.12.3",
+  "host_cpu_count": 208,
+  "host_mem_total_kb": 2113389780,
+  "cgroup_memory_max": "250999996416",
+  "cgroup_cpu_max": "2210000 100000",
+  "pod_id": null,
+  "image": null,
+  "lock_commit": "7830c687235f71b225166a31545c7906689671c1"
+}

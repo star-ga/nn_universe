@@ -1,0 +1,21 @@
+{
+  "substrate": "pythia14b_pile_loss",
+  "seed": 0,
+  "model_id": "EleutherAI/pythia-1.4b",
+  "quantization": "fp16",
+  "loss_type": "next_token_cross_entropy",
+  "probe_distribution": "pile_val_local_cache",
+  "n_params": 1414647808,
+  "n_probes": 200,
+  "load_time_s": 4.7,
+  "fim_compute_time_s": 822.9,
+  "t1_t3": 636.812024255302,
+  "log10_t1_t3": 2.8040112551354306,
+  "gini": 0.8298260807927785,
+  "effective_rank_n": 0.00025407331088983374,
+  "top_1pct_mass": 0.6384067916136419,
+  "raw_fim_path": "/workspace/v12/results/pythia14b_pile_loss_seed0_item2_raw_fim.npy",
+  "schema_version": "v12.1",
+  "predicted": "T_1/T_3 > 100, ~0.3-1 dex lower than Gaussian-probe V11.x",
+  "falsifier": "T_1/T_3 < 100 under real-LM-loss probes"
+}

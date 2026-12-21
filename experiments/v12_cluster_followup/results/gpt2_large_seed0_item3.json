@@ -1,0 +1,16 @@
+{
+  "substrate": "gpt2_large",
+  "seed": 0,
+  "model_name": "gpt2-large",
+  "probe_distribution": "gaussian_text",
+  "n_params": 774030080,
+  "n_probes": 200,
+  "elapsed_s": 235.3,
+  "t1_t3": 759.9876495239151,
+  "log10_t1_t3": 2.880806534666061,
+  "gini": 0.8490190376240169,
+  "effective_rank_n": 9.82623096371023e-07,
+  "top_1pct_mass": 0.6077148932715054,
+  "raw_fim_path": "/workspace/v12/results/gpt2_large_seed0_item3_raw_fim.npy",
+  "schema_version": "v12.1"
+}

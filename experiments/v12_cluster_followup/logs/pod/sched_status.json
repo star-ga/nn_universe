@@ -1,0 +1,142 @@
+{
+ "pythia14b_pile_loss_seed0_item2": {
+  "state": "done",
+  "rc": 0,
+  "wall_s": 1172.7,
+  "started": 1797832314.8236709
+ },
+ "pythia14b_pile_loss_seed1_item2": {
+  "state": "done",
+  "rc": 0,
+  "wall_s": 1192.7,
+  "started": 1797832314.826139
+ },
+ "pythia14b_pile_loss_seed2_item2": {
+  "state": "running",
+  "started": 1797833487.5118108
+ },
+ "pythia28b_pile_loss_seed0_item2": {
+  "state": "queued"
+ },
+ "pythia28b_pile_loss_seed1_item2": {
+  "state": "queued"
+ },
+ "pythia28b_pile_loss_seed2_item2": {
+  "state": "queued"
+ },
+ "mamba_790m_pile_loss_seed0_item2": {
+  "state": "running",
+  "started": 1797832364.929101
+ },
+ "mamba_790m_pile_loss_seed1_item2": {
+  "state": "queued"
+ },
+ "mamba_790m_pile_loss_seed2_item2": {
+  "state": "queued"
+ },
+ "olmoe_1b7b_pile_loss_seed0_item2": {
+  "state": "failed",
+  "rc": "ram_exceeds_pod"
+ },
+ "olmoe_1b7b_pile_loss_seed1_item2": {
+  "state": "failed",
+  "rc": "ram_exceeds_pod"
+ },
+ "pythia69b_pile_loss_seed0_item2": {
+  "state": "failed",
+  "rc": "ram_exceeds_pod"
+ },
+ "pythia69b_pile_loss_seed1_item2": {
+  "state": "failed",
+  "rc": "ram_exceeds_pod"
+ },
+ "resnet50_imagenet1k_seed0_item3": {
+  "state": "running",
+  "started": 1797833507.5661812
+ },
+ "resnet50_imagenet1k_seed1_item3": {
+  "state": "queued"
+ },
+ "resnet50_imagenet1k_seed2_item3": {
+  "state": "queued"
+ },
+ "resnet50_imagenet1k_seed3_item3": {
+  "state": "queued"
+ },
+ "resnet50_imagenet1k_seed4_item3": {
+  "state": "queued"
+ },
+ "vit_l_16_seed0_item3": {
+  "state": "queued"
+ },
+ "vit_l_16_seed1_item3": {
+  "state": "queued"
+ },
+ "vit_l_16_seed2_item3": {
+  "state": "queued"
+ },
+ "vit_l_16_seed3_item3": {
+  "state": "queued"
+ },
+ "vit_l_16_seed4_item3": {
+  "state": "queued"
+ },
+ "gpt2_large_seed0_item3": {
+  "state": "failed",
+  "rc": "prefetch"
+ },
+ "gpt2_large_seed1_item3": {
+  "state": "failed",
+  "rc": "prefetch"
+ },
+ "gpt2_large_seed2_item3": {
+  "state": "failed",
+  "rc": "prefetch"
+ },
+ "gpt2_large_seed3_item3": {
+  "state": "failed",
+  "rc": "prefetch"
+ },
+ "gpt2_large_seed4_item3": {
+  "state": "failed",
+  "rc": "prefetch"
+ },
+ "mamba_790m_hf_seed0_item3": {
+  "state": "queued"
+ },
+ "mamba_790m_hf_seed1_item3": {
+  "state": "queued"
+ },
+ "mamba_790m_hf_seed2_item3": {
+  "state": "queued"
+ },
+ "mamba_790m_hf_seed3_item3": {
+  "state": "queued"
+ },
+ "mamba_790m_hf_seed4_item3": {
+  "state": "queued"
+ },
+ "pythia28b_probe_sweep_seed42_item4": {
+  "state": "queued"
+ },
+ "rff_kernel_ridge_300m_seed0_item5": {
+  "state": "running",
+  "started": 1797832294.8028865
+ },
+ "rff_kernel_ridge_300m_seed1_item5": {
+  "state": "running",
+  "started": 1797832294.804179
+ },
+ "rff_kernel_ridge_300m_seed2_item5": {
+  "state": "running",
+  "started": 1797832294.8048413
+ },
+ "rff_kernel_ridge_300m_seed3_item5": {
+  "state": "running",
+  "started": 1797832294.8056626
+ },
+ "rff_kernel_ridge_300m_seed4_item5": {
+  "state": "running",
+  "started": 1797832294.8062909
+ }
+}
