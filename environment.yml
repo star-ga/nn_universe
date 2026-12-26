@@ -14,10 +14,10 @@ dependencies:
       - numpy>=1.26,<2.3
       - scipy>=1.11,<1.16
       - torch>=2.1,<2.7
-      - transformers>=4.40,<4.50
+      - transformers>=5.25,<5.28
       - datasets>=2.14,<3.5
       - torchvision>=0.18,<0.22
-      - huggingface_hub>=0.20,<0.30
-      - safetensors>=0.4,<0.6
+      - huggingface_hub>=2.4,<3.0
+      - safetensors>=0.8,<0.9
       - matplotlib>=3.8
       - pytest>=8.0
