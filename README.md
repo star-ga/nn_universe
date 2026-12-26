@@ -56,6 +56,15 @@ Wall-clock on a single CPU is ~12 minutes; on a CUDA GPU ~3 minutes. The
 script runs the four load-bearing experiments and writes JSONs alongside
 the committed reference outputs for byte-level comparison.
 
+**Library versions.** The four experiments below do not use `transformers`. The runs on
+pretrained models (V9, V11, V12) were measured with `transformers` 4.49.0,
+`huggingface_hub` below 0.30 and `safetensors` below 0.6. `requirements.txt` now asks for
+`transformers` 5.25 or later, because the 4.x line has a published security advisory.
+Old against new versions, same seeds, on small models: distilgpt2 and pythia-70m give equal
+numbers; mamba-130m changes $T_1/T_3$ by +0.8 %, and a small random OLMoE by +0.016 %.
+The large models were not run again. To repeat the original numbers, use the old versions in
+an environment of their own.
+
 | Experiment | Script | Reference output |
 |---|---|---|
 | V5.0 dichotomy stats | `experiments/v5_0_dichotomy_stats/dichotomy_stats.py` | `dichotomy_stats_results.json` |
