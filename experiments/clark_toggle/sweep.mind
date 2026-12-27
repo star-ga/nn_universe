@@ -1,0 +1,83 @@
+fn mix(x: i64) -> i64 {
+    let z = x - 7046029254386353131;
+    let a = (z ^ ((z >> 30) & 17179869183)) * (-4658895280553007687);
+    let b = (a ^ ((a >> 27) & 137438953471)) * (-7723592293110705685);
+    b ^ ((b >> 31) & 8589934591)
+}
+
+fn rot(x: i64, n: i64) -> i64 {
+    (x << n) | ((x >> (64 - n)) & ((1 << n) - 1))
+}
+
+fn state(x: i64, t: i64, steps: i64, arm: i64) -> i64 {
+    let mut y = x;
+    let mut j = 0;
+    while j < steps {
+        let r = (7 * (j + 1)) % 63 + 1;
+        let a = rot(t, r);
+        let b = rot(t, (13 + 11 * j) % 63 + 1);
+        if arm == 0 {
+            y = (y ^ a) + b;
+        } else {
+            if arm == 1 {
+                y = (y & a) ^ b;
+            } else {
+                let h = patch(y);
+                y = h ^ (rot(h, r) & a) ^ b;
+            }
+        }
+        j = j + 1;
+    }
+    y
+}
+
+fn bits(x: i64) -> i64 {
+    let mut n = 0;
+    let mut v = x;
+    while v != 0 {
+        v = v & (v - 1);
+        n = n + 1;
+    }
+    n
+}
+
+fn row(seed: i64, steps: i64, arm: i64) -> i64 {
+    let theta = mix(seed ^ (-6510615555426900571));
+    let mut k = 0;
+    while k < 64 {
+        let mut total = 0;
+        let mut m = 1;
+        while m <= 1000 {
+            let x = mix(seed ^ (m * (-7046029254386353131)));
+            let y = state(x, theta, steps, arm);
+            let other = state(x, theta ^ (1 << k), steps, arm);
+            let distance = bits(y ^ other);
+            total = total + distance * distance;
+            m = m + 1;
+        }
+        print(total);
+        k = k + 1;
+    }
+    0
+}
+
+fn baseline(seed: i64, steps: i64, arm: i64) -> i64 {
+    let theta = mix(seed ^ (-6510615555426900571));
+    let mut m = 1;
+    while m <= 1000 {
+        let x = mix(seed ^ (m * (-7046029254386353131)));
+        print(state(x, theta, steps, arm));
+        m = m + 1;
+    }
+    row(seed, steps, arm)
+}
+
+fn inputs(seed: i64) -> i64 {
+    print(mix(seed ^ (-6510615555426900571)));
+    let mut m = 1;
+    while m <= 1000 {
+        print(mix(seed ^ (m * (-7046029254386353131))));
+        m = m + 1;
+    }
+    0
+}

@@ -244,3 +244,11 @@ P1 review proposal · BACKLOG / NOT_RUN. Existing priorities and approval gates 
 For a finite deterministic toy system, freeze the allowed interventions, observation map and prediction horizon. Partition reachable histories by their outputs under every allowed future input sequence through that horizon. If K histories are pairwise distinguishable, an exact deterministic predictor with no external history needs at least K internal states. Supply a separating continuation for each pair.
 
 Start with four candidate rules, two indistinguishable under passive observation. Add one probe and recompute the partition. Report rule identification separately from predictor state count. For a communication claim, specify the cut and all shared information. Keep noisy observations and extrapolation to physical systems outside the result unless separately justified. This is a proposed falsification test, with no change to empirical results.
+
+## Clark discrete toggle replication (2026-12-27)
+
+[Native MIND sweep and exploratory controls](../experiments/clark_toggle/README.md).
+The 240 public configurations match on all 15,360 integer sums. The layer-local
+and continuous B diagnostics are exploratory. Next compare equal-dimensional
+perturbation groups and matched readouts, then test width and depth sensitivity.
+Keep discrete toggle scores separate from the gradient-based panel.

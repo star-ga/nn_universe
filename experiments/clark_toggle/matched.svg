@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 390">
+<rect width="940" height="390" fill="#f7f9fc"/>
+<g font-family="sans-serif" fill="#163149" font-size="12">
+<text x="22" y="32" text-anchor="start" font-size="20">NN_Universe   /   Matched depth · discrete parameter toggles</text>
+<rect x="23" y="53" width="14" height="5" fill="#0065ab"/>
+<text x="45" y="60" text-anchor="start" font-size="12">A   Reversible</text>
+<rect x="203" y="53" width="14" height="5" fill="#ce5100"/>
+<text x="225" y="60" text-anchor="start" font-size="12">B   Irreversible</text>
+<rect x="383" y="53" width="14" height="5" fill="#007968"/>
+<text x="405" y="60" text-anchor="start" font-size="12">C   HaPPY-derived</text>
+<text x="48" y="103" text-anchor="start" font-size="15">T1/T3 · log scale</text>
+<path d="M48 315.0h234" stroke="#c8d5df"/>
+<text x="42" y="319.0" text-anchor="end" font-size="11">1</text>
+<path d="M48 269.6734808016321h234" stroke="#c8d5df"/>
+<text x="42" y="273.6734808016321" text-anchor="end" font-size="11">3</text>
+<path d="M48 220.0h234" stroke="#c8d5df"/>
+<text x="42" y="224.0" text-anchor="end" font-size="11">10</text>
+<path d="M48 174.67348080163208h234" stroke="#c8d5df"/>
+<text x="42" y="178.67348080163208" text-anchor="end" font-size="11">30</text>
+<path d="M48 125.0h234" stroke="#c8d5df"/>
+<text x="42" y="129.0" text-anchor="end" font-size="11">100</text>
+<text x="48" y="336" text-anchor="middle" font-size="11">2</text>
+<text x="61" y="336" text-anchor="middle" font-size="11">3</text>
+<text x="74" y="336" text-anchor="middle" font-size="11">4</text>
+<text x="100" y="336" text-anchor="middle" font-size="11">6</text>
+<text x="126" y="336" text-anchor="middle" font-size="11">8</text>
+<text x="178" y="336" text-anchor="middle" font-size="11">12</text>
+<text x="230" y="336" text-anchor="middle" font-size="11">16</text>
+<text x="282" y="336" text-anchor="middle" font-size="11">20</text>
+<circle cx="48" cy="295.640" r="3" fill="#0065ab"/>
+<circle cx="61" cy="297.127" r="3" fill="#0065ab"/>
+<circle cx="74" cy="299.792" r="3" fill="#0065ab"/>
+<circle cx="100" cy="301.591" r="3" fill="#0065ab"/>
+<circle cx="126" cy="304.721" r="3" fill="#0065ab"/>
+<circle cx="178" cy="306.115" r="3" fill="#0065ab"/>
+<circle cx="230" cy="310.197" r="3" fill="#0065ab"/>
+<circle cx="282" cy="310.442" r="3" fill="#0065ab"/>
+<polyline stroke="#0065ab" fill="none" stroke-width="2" points="48,295.640 61,297.127 74,299.792 100,301.591 126,304.721 178,306.115 230,310.197 282,310.442"/>
+<circle cx="48" cy="264.762" r="3" fill="#ce5100"/>
+<circle cx="61" cy="240.539" r="3" fill="#ce5100"/>
+<circle cx="74" cy="232.801" r="3" fill="#ce5100"/>
+<circle cx="100" cy="230.804" r="3" fill="#ce5100"/>
+<circle cx="126" cy="223.052" r="3" fill="#ce5100"/>
+<circle cx="178" cy="229.361" r="3" fill="#ce5100"/>
+<circle cx="230" cy="227.236" r="3" fill="#ce5100"/>
+<circle cx="282" cy="234.486" r="3" fill="#ce5100"/>
+<polyline stroke="#ce5100" fill="none" stroke-width="2" points="48,264.762 61,240.539 74,232.801 100,230.804 126,223.052 178,229.361 230,227.236 282,234.486"/>
+<circle cx="48" cy="164.011" r="3" fill="#007968"/>
+<circle cx="61" cy="229.782" r="3" fill="#007968"/>
+<circle cx="74" cy="264.193" r="3" fill="#007968"/>
+<circle cx="100" cy="299.571" r="3" fill="#007968"/>
+<circle cx="126" cy="304.654" r="3" fill="#007968"/>
+<circle cx="178" cy="310.167" r="3" fill="#007968"/>
+<circle cx="230" cy="310.898" r="3" fill="#007968"/>
+<circle cx="282" cy="312.953" r="3" fill="#007968"/>
+<polyline stroke="#007968" fill="none" stroke-width="2" points="48,164.011 61,229.782 74,264.193 100,299.571 126,304.654 178,310.167 230,310.898 282,312.953"/>
+<text x="356" y="103" text-anchor="start" font-size="15">Gini</text>
+<path d="M356 315.0h234" stroke="#c8d5df"/>
+<text x="350" y="319.0" text-anchor="end" font-size="11">0</text>
+<path d="M356 267.5h234" stroke="#c8d5df"/>
+<text x="350" y="271.5" text-anchor="end" font-size="11">0.2</text>
+<path d="M356 220.0h234" stroke="#c8d5df"/>
+<text x="350" y="224.0" text-anchor="end" font-size="11">0.4</text>
+<path d="M356 172.50000000000003h234" stroke="#c8d5df"/>
+<text x="350" y="176.50000000000003" text-anchor="end" font-size="11">0.6</text>
+<path d="M356 125.0h234" stroke="#c8d5df"/>
+<text x="350" y="129.0" text-anchor="end" font-size="11">0.8</text>
+<text x="356" y="336" text-anchor="middle" font-size="11">2</text>
+<text x="369" y="336" text-anchor="middle" font-size="11">3</text>
+<text x="382" y="336" text-anchor="middle" font-size="11">4</text>
+<text x="408" y="336" text-anchor="middle" font-size="11">6</text>
+<text x="434" y="336" text-anchor="middle" font-size="11">8</text>
+<text x="486" y="336" text-anchor="middle" font-size="11">12</text>
+<text x="538" y="336" text-anchor="middle" font-size="11">16</text>
+<text x="590" y="336" text-anchor="middle" font-size="11">20</text>
+<circle cx="356" cy="291.293" r="3" fill="#0065ab"/>
+<circle cx="369" cy="295.779" r="3" fill="#0065ab"/>
+<circle cx="382" cy="297.844" r="3" fill="#0065ab"/>
+<circle cx="408" cy="301.144" r="3" fill="#0065ab"/>
+<circle cx="434" cy="303.259" r="3" fill="#0065ab"/>
+<circle cx="486" cy="305.642" r="3" fill="#0065ab"/>
+<circle cx="538" cy="309.483" r="3" fill="#0065ab"/>
+<circle cx="590" cy="309.330" r="3" fill="#0065ab"/>
+<polyline stroke="#0065ab" fill="none" stroke-width="2" points="356,291.293 369,295.779 382,297.844 408,301.144 434,303.259 486,305.642 538,309.483 590,309.330"/>
+<circle cx="356" cy="250.532" r="3" fill="#ce5100"/>
+<circle cx="369" cy="236.644" r="3" fill="#ce5100"/>
+<circle cx="382" cy="223.478" r="3" fill="#ce5100"/>
+<circle cx="408" cy="222.681" r="3" fill="#ce5100"/>
+<circle cx="434" cy="222.863" r="3" fill="#ce5100"/>
+<circle cx="486" cy="221.572" r="3" fill="#ce5100"/>
+<circle cx="538" cy="224.386" r="3" fill="#ce5100"/>
+<circle cx="590" cy="228.531" r="3" fill="#ce5100"/>
+<polyline stroke="#ce5100" fill="none" stroke-width="2" points="356,250.532 369,236.644 382,223.478 408,222.681 434,222.863 486,221.572 538,224.386 590,228.531"/>
+<circle cx="356" cy="172.015" r="3" fill="#007968"/>
+<circle cx="369" cy="213.974" r="3" fill="#007968"/>
+<circle cx="382" cy="251.508" r="3" fill="#007968"/>
+<circle cx="408" cy="298.264" r="3" fill="#007968"/>
+<circle cx="434" cy="304.229" r="3" fill="#007968"/>
+<circle cx="486" cy="310.223" r="3" fill="#007968"/>
+<circle cx="538" cy="312.977" r="3" fill="#007968"/>
+<circle cx="590" cy="313.527" r="3" fill="#007968"/>
+<polyline stroke="#007968" fill="none" stroke-width="2" points="356,172.015 369,213.974 382,251.508 408,298.264 434,304.229 486,310.223 538,312.977 590,313.527"/>
+<text x="664" y="103" text-anchor="start" font-size="15">Diagonal participation ratio</text>
+<path d="M664 315.0h234" stroke="#c8d5df"/>
+<text x="658" y="319.0" text-anchor="end" font-size="11">0</text>
+<path d="M664 267.5h234" stroke="#c8d5df"/>
+<text x="658" y="271.5" text-anchor="end" font-size="11">16</text>
+<path d="M664 220.0h234" stroke="#c8d5df"/>
+<text x="658" y="224.0" text-anchor="end" font-size="11">32</text>
+<path d="M664 172.5h234" stroke="#c8d5df"/>
+<text x="658" y="176.5" text-anchor="end" font-size="11">48</text>
+<path d="M664 125.0h234" stroke="#c8d5df"/>
+<text x="658" y="129.0" text-anchor="end" font-size="11">64</text>
+<text x="664" y="336" text-anchor="middle" font-size="11">2</text>
+<text x="677" y="336" text-anchor="middle" font-size="11">3</text>
+<text x="690" y="336" text-anchor="middle" font-size="11">4</text>
+<text x="716" y="336" text-anchor="middle" font-size="11">6</text>
+<text x="742" y="336" text-anchor="middle" font-size="11">8</text>
+<text x="794" y="336" text-anchor="middle" font-size="11">12</text>
+<text x="846" y="336" text-anchor="middle" font-size="11">16</text>
+<text x="898" y="336" text-anchor="middle" font-size="11">20</text>
+<circle cx="664" cy="130.709" r="3" fill="#0065ab"/>
+<circle cx="677" cy="128.925" r="3" fill="#0065ab"/>
+<circle cx="690" cy="128.048" r="3" fill="#0065ab"/>
+<circle cx="716" cy="127.021" r="3" fill="#0065ab"/>
+<circle cx="742" cy="126.456" r="3" fill="#0065ab"/>
+<circle cx="794" cy="125.934" r="3" fill="#0065ab"/>
+<circle cx="846" cy="125.320" r="3" fill="#0065ab"/>
+<circle cx="898" cy="125.342" r="3" fill="#0065ab"/>
+<polyline stroke="#0065ab" fill="none" stroke-width="2" points="664,130.709 677,128.925 690,128.048 716,127.021 742,126.456 794,125.934 846,125.320 898,125.342"/>
+<circle cx="664" cy="161.768" r="3" fill="#ce5100"/>
+<circle cx="677" cy="178.158" r="3" fill="#ce5100"/>
+<circle cx="690" cy="189.554" r="3" fill="#ce5100"/>
+<circle cx="716" cy="193.624" r="3" fill="#ce5100"/>
+<circle cx="742" cy="200.453" r="3" fill="#ce5100"/>
+<circle cx="794" cy="195.495" r="3" fill="#ce5100"/>
+<circle cx="846" cy="194.918" r="3" fill="#ce5100"/>
+<circle cx="898" cy="188.542" r="3" fill="#ce5100"/>
+<polyline stroke="#ce5100" fill="none" stroke-width="2" points="664,161.768 677,178.158 690,189.554 716,193.624 742,200.453 794,195.495 846,194.918 898,188.542"/>
+<circle cx="664" cy="239.201" r="3" fill="#007968"/>
+<circle cx="677" cy="193.848" r="3" fill="#007968"/>
+<circle cx="690" cy="159.470" r="3" fill="#007968"/>
+<circle cx="716" cy="128.151" r="3" fill="#007968"/>
+<circle cx="742" cy="126.299" r="3" fill="#007968"/>
+<circle cx="794" cy="125.278" r="3" fill="#007968"/>
+<circle cx="846" cy="125.073" r="3" fill="#007968"/>
+<circle cx="898" cy="125.029" r="3" fill="#007968"/>
+<polyline stroke="#007968" fill="none" stroke-width="2" points="664,239.201 677,193.848 690,159.470 716,128.151 742,126.299 794,125.278 846,125.073 898,125.029"/>
+<text x="22" y="372" text-anchor="start" font-size="12">Horizontal axis: depth L. Each point averages five seed-level statistics. 64 shared parameters, 1,000 probes per seed.</text>
+</g></svg>
