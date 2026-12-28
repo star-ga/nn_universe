@@ -1,2 +1,4 @@
 raw.txt
+soft_native/
+soft_mlir/
 __pycache__/

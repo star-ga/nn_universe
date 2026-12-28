@@ -1,0 +1,357 @@
+// Softmax-gate version of the three arms. Appended to patch.mind and sweep.mind.
+// Every keyed gate becomes a mixture of AND, OR, XOR with three logits.
+// All arrays hold f64 values as their 64-bit patterns.
+
+fn get(p: i64, i: i64) -> f64 {
+    __mind_bits_to_f64(__mind_load_i64(p + 8 * i))
+}
+
+fn set(p: i64, i: i64, v: f64) -> i64 {
+    __mind_store_i64(p + 8 * i, __mind_f64_to_bits(v));
+    0
+}
+
+fn clear(p: i64, n: i64) -> i64 {
+    let mut i: i64 = 0;
+    while i < n {
+        __mind_store_i64(p + 8 * i, 0);
+        i = i + 1;
+    }
+    0
+}
+
+fn expo(x: f64) -> f64 {
+    let y: f64 = x / 16.0;
+    let mut s: f64 = 1.0;
+    let mut k: i64 = 20;
+    while k > 0 {
+        s = 1.0 + s * y / (k as f64);
+        k = k - 1;
+    }
+    s = s * s;
+    s = s * s;
+    s = s * s;
+    s * s
+}
+
+// Sum of twelve 32-bit uniforms minus 6: mean 0, variance 1, exact in f64.
+fn normal(seed: i64, n: i64) -> f64 {
+    let mut total: i64 = 0;
+    let mut u: i64 = 1;
+    while u <= 12 {
+        let word = mix((seed ^ 6148914691236517205) ^ ((12 * n + u) * (-7046029254386353131)));
+        total = total + ((word >> 32) & 4294967295);
+        u = u + 1;
+    }
+    (total as f64) / 4294967296.0 - 6.0
+}
+
+// p[g][i][c]: gate g (0 first, 1 second), bit i, op c (0 AND, 1 OR, 2 XOR).
+// hardness < 0 selects the exact circuit.
+fn mixture(p: i64, seed: i64, arm: i64, hardness: i64, draw: i64) -> i64 {
+    let mut n: i64 = 0;
+    while n < 128 {
+        let mut own: i64 = 2;
+        if n < 64 {
+            if arm > 0 { own = 0; }
+        }
+        if hardness < 0 {
+            set(p, 3 * n, 0.0);
+            set(p, 3 * n + 1, 0.0);
+            set(p, 3 * n + 2, 0.0);
+            set(p, 3 * n + own, 1.0);
+        } else {
+            let mut c: i64 = 0;
+            let mut total: f64 = 0.0;
+            while c < 3 {
+                let on: i64 = ((1 << own) >> c) & 1;
+                let e: f64 = expo(0.3 * normal(seed, 384 * draw + 3 * n + c) + ((hardness * on) as f64));
+                set(p, 3 * n + c, e);
+                total = total + e;
+                c = c + 1;
+            }
+            c = 0;
+            while c < 3 {
+                set(p, 3 * n + c, get(p, 3 * n + c) / total);
+                c = c + 1;
+            }
+        }
+        n = n + 1;
+    }
+    0
+}
+
+fn gate(p: i64, n: i64, u: f64, k: f64) -> f64 {
+    let both: f64 = u * k;
+    let any: f64 = u + k - both;
+    get(p, 3 * n) * both + get(p, 3 * n + 1) * any + get(p, 3 * n + 2) * (any - both)
+}
+
+// Derivative of the gate in one input, given the other input.
+fn slope(p: i64, n: i64, other: f64) -> f64 {
+    get(p, 3 * n) * other + get(p, 3 * n + 1) * (1.0 - other) + get(p, 3 * n + 2) * (1.0 - 2.0 * other)
+}
+
+// Adds the three logit derivatives of one gate to grad.
+fn logits(p: i64, n: i64, u: f64, k: f64, out: f64, adj: f64, grad: i64) -> i64 {
+    let both: f64 = u * k;
+    let any: f64 = u + k - both;
+    set(grad, 3 * n, adj * get(p, 3 * n) * (both - out));
+    set(grad, 3 * n + 1, adj * get(p, 3 * n + 1) * (any - out));
+    set(grad, 3 * n + 2, adj * get(p, 3 * n + 2) * (any - both - out));
+    0
+}
+
+fn unit(word: i64, i: i64) -> f64 {
+    ((word >> i) & 1) as f64
+}
+
+// rows[0..65] are offsets, members follow: inputs of each parity output.
+fn parity_rows(rows: i64) -> i64 {
+    let mut n: i64 = 65;
+    let mut i: i64 = 0;
+    while i < 64 {
+        __mind_store_i64(rows + 8 * i, n);
+        let mut j: i64 = 0;
+        while j < 64 {
+            if ((patch(1 << j) >> i) & 1) == 1 {
+                __mind_store_i64(rows + 8 * n, j);
+                n = n + 1;
+            }
+            j = j + 1;
+        }
+        i = i + 1;
+    }
+    __mind_store_i64(rows + 512, n);
+    0
+}
+
+fn parity(rows: i64, x: i64, h: i64) -> i64 {
+    let mut i: i64 = 0;
+    while i < 64 {
+        let mut z: f64 = 1.0;
+        let mut n: i64 = __mind_load_i64(rows + 8 * i);
+        let end: i64 = __mind_load_i64(rows + 8 * i + 8);
+        while n < end {
+            z = z * (1.0 - 2.0 * get(x, __mind_load_i64(rows + 8 * n)));
+            n = n + 1;
+        }
+        set(h, i, (1.0 - z) / 2.0);
+        i = i + 1;
+    }
+    0
+}
+
+fn parity_back(rows: i64, x: i64, hadj: i64, xadj: i64, tail: i64) -> i64 {
+    let mut i: i64 = 0;
+    while i < 64 {
+        let start: i64 = __mind_load_i64(rows + 8 * i);
+        let end: i64 = __mind_load_i64(rows + 8 * i + 8);
+        let adj: f64 = get(hadj, i);
+        set(tail, end - start, 1.0);
+        let mut n: i64 = end - 1;
+        while n >= start {
+            let t: f64 = get(tail, n - start + 1) * (1.0 - 2.0 * get(x, __mind_load_i64(rows + 8 * n)));
+            set(tail, n - start, t);
+            n = n - 1;
+        }
+        let mut head: f64 = 1.0;
+        n = start;
+        while n < end {
+            let j: i64 = __mind_load_i64(rows + 8 * n);
+            set(xadj, j, get(xadj, j) + adj * head * get(tail, n - start + 1));
+            head = head * (1.0 - 2.0 * get(x, j));
+            n = n + 1;
+        }
+        i = i + 1;
+    }
+    0
+}
+
+fn pick(on: i64, a: f64, b: f64) -> f64 {
+    if on == 1 { a } else { b }
+}
+
+fn xor(a: f64, b: f64) -> f64 {
+    a + b - 2.0 * a * b
+}
+
+// One layer. s has five blocks of 65: input, h, v, gate-2 output, carry.
+// The next layer's input block starts at s + 2600.
+fn forward(arm: i64, p: i64, rows: i64, s: i64, a: i64, b: i64, r: i64) -> i64 {
+    let h: i64 = s + 520;
+    let c: i64 = s + 2080;
+    let is_a: i64 = (2 - arm) / 2;
+    let is_c: i64 = arm / 2;
+    clear(h, 65);
+    if arm == 2 { parity(rows, s, h); }
+    set(c, 0, 0.0);
+    let mut i: i64 = 0;
+    while i < 64 {
+        let kb: f64 = unit(b, i);
+        let ci: f64 = get(c, i);
+        let v: f64 = gate(p, i, pick(is_c, get(h, (i - r) & 63), get(s, i)), unit(a, i));
+        let o: f64 = gate(p, 64 + i, pick(is_c, xor(get(h, i), v), v), kb);
+        let made: f64 = v * kb;
+        let kept: f64 = o * ci;
+        set(s + 1040, i, v);
+        set(s + 1560, i, o);
+        set(c, i + 1, pick(is_a, made + kept - made * kept, 0.0));
+        set(s + 2600, i, xor(o, ci));
+        i = i + 1;
+    }
+    0
+}
+
+// Reverse sweep of one layer. adj holds the output derivative and receives
+// the input derivative. gw gets 384 logit terms, gk 64 key terms.
+fn backward(arm: i64, p: i64, rows: i64, s: i64, a: i64, b: i64, r: i64, t: i64, adj: i64, gw: i64, gk: i64, work: i64) -> i64 {
+    let h: i64 = s + 520;
+    let c: i64 = s + 2080;
+    let is_a: i64 = (2 - arm) / 2;
+    let is_c: i64 = arm / 2;
+    let hadj: i64 = work;
+    let xadj: i64 = work + 512;
+    clear(work, 128);
+    clear(gk, 64);
+    // Slot 64 of the carry block is free after the forward pass: carry derivative.
+    set(c, 64, 0.0);
+    let mut i: i64 = 63;
+    while i >= 0 {
+        let ka: f64 = unit(a, i);
+        let kb: f64 = unit(b, i);
+        let v: f64 = get(s + 1040, i);
+        let o: f64 = get(s + 1560, i);
+        let hi: f64 = get(h, i);
+        let ci: f64 = get(c, i);
+        let made: f64 = v * kb;
+        let kept: f64 = o * ci;
+        let through: f64 = get(c, 64) * (1.0 - made);
+        let fresh: f64 = get(c, 64) * (1.0 - kept);
+        let out: f64 = get(adj, i);
+        let oadj: f64 = out * (1.0 - 2.0 * ci) + through * ci;
+        set(c, 64, pick(is_a, out * (1.0 - 2.0 * o) + through * o, 0.0));
+        let q: f64 = pick(is_c, xor(hi, v), v);
+        let u: f64 = pick(is_c, get(h, (i - r) & 63), get(s, i));
+        let qadj: f64 = oadj * slope(p, 64 + i, kb);
+        logits(p, 64 + i, q, kb, o, oadj, gw);
+        let vadj: f64 = qadj * pick(is_c, 1.0 - 2.0 * hi, 1.0) + fresh * kb;
+        logits(p, i, u, ka, v, vadj, gw);
+        let down: f64 = vadj * slope(p, i, ka);
+        set(xadj, i, down);
+        set(hadj, i, get(hadj, i) + qadj * (1.0 - 2.0 * v));
+        set(hadj, (i - r) & 63, get(hadj, (i - r) & 63) + down);
+        let ia: i64 = (i - r) & 63;
+        let ib: i64 = (i - t) & 63;
+        set(gk, ia, get(gk, ia) + vadj * slope(p, i, u));
+        set(gk, ib, get(gk, ib) + oadj * slope(p, 64 + i, q) + fresh * v);
+        i = i - 1;
+    }
+    if arm == 2 {
+        clear(xadj, 64);
+        parity_back(rows, s, hadj, xadj, work + 1024);
+    }
+    i = 0;
+    while i < 64 {
+        set(adj, i, get(xadj, i));
+        i = i + 1;
+    }
+    0
+}
+
+fn add_square(total: i64, part: i64, n: i64, y: f64) -> i64 {
+    let mut i: i64 = 0;
+    while i < n {
+        let g: f64 = y * get(part, i);
+        set(total, i, get(total, i) + g * g);
+        i = i + 1;
+    }
+    0
+}
+
+fn add(total: i64, part: i64, n: i64) -> i64 {
+    let mut i: i64 = 0;
+    while i < n {
+        set(total, i, get(total, i) + get(part, i));
+        i = i + 1;
+    }
+    0
+}
+
+fn show(p: i64, n: i64) -> i64 {
+    let mut i: i64 = 0;
+    while i < n {
+        print(__mind_load_i64(p + 8 * i));
+        i = i + 1;
+    }
+    0
+}
+
+// fresh = 0 repeats one set of 384 random logits in every layer, 1 draws new ones.
+// Prints bit patterns of sums over 1,000 probes of (y dy/dparameter)^2:
+// mean output, 384 tied logits, 64 tied keys, then per layer 384 and 64.
+fn soft(seed: i64, depth: i64, arm: i64, hardness: i64, fresh: i64) -> i64 {
+    let theta = mix(seed ^ (-6510615555426900571));
+    let p: i64 = __mind_alloc(3072 * depth);
+    let rows: i64 = __mind_alloc(40000);
+    let s: i64 = __mind_alloc(2600 * (depth + 1));
+    let adj: i64 = __mind_alloc(512);
+    let work: i64 = __mind_alloc(2048);
+    let gw: i64 = __mind_alloc(3072);
+    let gk: i64 = __mind_alloc(512);
+    let tw: i64 = __mind_alloc(3072);
+    let tk: i64 = __mind_alloc(512);
+    let size: i64 = 448 * (depth + 1);
+    let sums: i64 = __mind_alloc(8 * size);
+    clear(sums, size);
+    let mut k: i64 = 0;
+    while k < depth {
+        mixture(p + 3072 * k, seed, arm, hardness, k * fresh);
+        k = k + 1;
+    }
+    parity_rows(rows);
+    let mut mean: f64 = 0.0;
+    let mut m: i64 = 1;
+    while m <= 1000 {
+        let x = mix(seed ^ (m * (-7046029254386353131)));
+        let mut i: i64 = 0;
+        while i < 64 {
+            set(s, i, unit(x, i));
+            i = i + 1;
+        }
+        let mut j: i64 = 0;
+        while j < depth {
+            let r: i64 = (7 * (j + 1)) % 63 + 1;
+            let t: i64 = (13 + 11 * j) % 63 + 1;
+            forward(arm, p + 3072 * j, rows, s + 2600 * j, rot(theta, r), rot(theta, t), r);
+            j = j + 1;
+        }
+        let mut y: f64 = 0.0;
+        i = 0;
+        while i < 64 {
+            y = y + get(s + 2600 * depth, i);
+            set(adj, i, 0.015625);
+            i = i + 1;
+        }
+        y = y / 64.0;
+        mean = mean + y;
+        clear(tw, 384);
+        clear(tk, 64);
+        j = depth - 1;
+        while j >= 0 {
+            let r: i64 = (7 * (j + 1)) % 63 + 1;
+            let t: i64 = (13 + 11 * j) % 63 + 1;
+            backward(arm, p + 3072 * j, rows, s + 2600 * j, rot(theta, r), rot(theta, t), r, t, adj, gw, gk, work);
+            add_square(sums + 3584 * (j + 1), gw, 384, y);
+            add_square(sums + 3584 * (j + 1) + 3072, gk, 64, y);
+            add(tw, gw, 384);
+            add(tk, gk, 64);
+            j = j - 1;
+        }
+        add_square(sums, tw, 384, y);
+        add_square(sums + 3072, tk, 64, y);
+        m = m + 1;
+    }
+    print(__mind_f64_to_bits(mean));
+    show(sums, size)
+}

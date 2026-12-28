@@ -249,6 +249,12 @@ Start with four candidate rules, two indistinguishable under passive observation
 
 [Native MIND sweep and exploratory controls](../experiments/clark_toggle/README.md).
 The 240 public configurations match on all 15,360 integer sums. The layer-local
-and continuous B diagnostics are exploratory. Next compare equal-dimensional
-perturbation groups and matched readouts, then test width and depth sensitivity.
-Keep discrete toggle scores separate from the gradient-based panel.
+and continuous B diagnostics are exploratory. Keep discrete toggle scores separate
+from the gradient-based panel.
+
+The softmax gates of the V6.3 sweep now run on the same wiring, with equal-dimensional
+groups and a matched readout. Softmax gates with separate logits per layer grow with
+depth, shared ones stay flat from 3 layers on. At 20 layers exact flips give small
+ratios, or none for per-layer flips in arm B, where most entries are zero. In the exact reversible circuit a derivative score also grows,
+but its size depends on the formula chosen between the bits. Next: larger widths and
+depths, the full spectrum, and a score free of parameter units and of that choice.
