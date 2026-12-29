@@ -248,8 +248,10 @@ Start with four candidate rules, two indistinguishable under passive observation
 
 ## Test whether spectral observations identify dynamics (2026-12-29)
 
-P1 · NOT_RUN. Roadmap review only. Existing priorities, holds and approval requirements remain in force.
+Status: Proposed; implementation and validation pending.
 
-Extend the finite observational equivalence review. Compare two symmetric matrices with identical eigenvalues and multiplicities but different responses to a fixed labeled probe. Start with diag(1,2) and diag(2,1) and the first coordinate vector. Treat coordinate permutations as equivalent when the probe is transformed with the system.
+Priority P1. Existing priorities, holds and approval requirements remain in force.
 
-Record the allowed observations and symmetry group before testing. Distinguish eigenvalue agreement, dynamical equivalence and physical interpretation. Require an independent prediction before extending any finite analogy to a physical model.
+Owned work: Extend the finite observational equivalence review. Compare two symmetric matrices with identical eigenvalues and multiplicities but different responses to a fixed labeled probe. Start with diag(1,2) and diag(2,1) and the first coordinate vector. Treat coordinate permutations as equivalent when the probe is transformed with the system.
+
+Acceptance: Record the allowed observations and symmetry group before testing. Distinguish eigenvalue agreement, dynamical equivalence and physical interpretation. Require an independent prediction before extending any finite analogy to a physical model.
