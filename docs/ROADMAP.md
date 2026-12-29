@@ -244,3 +244,12 @@ P1 review proposal · BACKLOG / NOT_RUN. Existing priorities and approval gates 
 For a finite deterministic toy system, freeze the allowed interventions, observation map and prediction horizon. Partition reachable histories by their outputs under every allowed future input sequence through that horizon. If K histories are pairwise distinguishable, an exact deterministic predictor with no external history needs at least K internal states. Supply a separating continuation for each pair.
 
 Start with four candidate rules, two indistinguishable under passive observation. Add one probe and recompute the partition. Report rule identification separately from predictor state count. For a communication claim, specify the cut and all shared information. Keep noisy observations and extrapolation to physical systems outside the result unless separately justified. This is a proposed falsification test, with no change to empirical results.
+
+
+## Test whether spectral observations identify dynamics (2026-12-29)
+
+P1 · NOT_RUN. Roadmap review only. Existing priorities, holds and approval requirements remain in force.
+
+Extend the finite observational equivalence review. Compare two symmetric matrices with identical eigenvalues and multiplicities but different responses to a fixed labeled probe. Start with diag(1,2) and diag(2,1) and the first coordinate vector. Treat coordinate permutations as equivalent when the probe is transformed with the system.
+
+Record the allowed observations and symmetry group before testing. Distinguish eigenvalue agreement, dynamical equivalence and physical interpretation. Require an independent prediction before extending any finite analogy to a physical model.
