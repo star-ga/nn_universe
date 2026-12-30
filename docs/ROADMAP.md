@@ -255,3 +255,13 @@ Priority P1. Existing priorities, holds and approval requirements remain in forc
 Owned work: Extend the finite observational equivalence review. Compare two symmetric matrices with identical eigenvalues and multiplicities but different responses to a fixed labeled probe. Start with diag(1,2) and diag(2,1) and the first coordinate vector. Treat coordinate permutations as equivalent when the probe is transformed with the system.
 
 Acceptance: Record the allowed observations and symmetry group before testing. Distinguish eigenvalue agreement, dynamical equivalence and physical interpretation. Require an independent prediction before extending any finite analogy to a physical model.
+
+## Test which measurements distinguish equivalent spectral models (2026-12-29)
+
+Status: Proposed; implementation and validation pending.
+
+Priority P2. Existing priorities, holds and approval requirements remain in force.
+
+Owned work: Extend the existing two-matrix probe example to a three-dimensional symmetric operator with a repeated eigenvalue. Rotate the operator relative to a fixed probe while preserving eigenvalues. Compare the moments of the probe response with a control that rotates both together.
+
+Acceptance: Compute the response using spectral projectors so a basis change inside a repeated eigenspace cannot change it. Predeclare a second probe and test whether it separates models indistinguishable to the first. Report remaining equivalences and counterexamples. This finite experiment carries no claim about physical reality.
