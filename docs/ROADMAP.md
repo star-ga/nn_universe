@@ -265,3 +265,11 @@ Priority P2. Existing priorities, holds and approval requirements remain in forc
 Owned work: Extend the existing two-matrix probe example to a three-dimensional symmetric operator with a repeated eigenvalue. Rotate the operator relative to a fixed probe while preserving eigenvalues. Compare the moments of the probe response with a control that rotates both together.
 
 Acceptance: Compute the response using spectral projectors so a basis change inside a repeated eigenspace cannot change it. Predeclare a second probe and test whether it separates models indistinguishable to the first. Report remaining equivalences and counterexamples. This finite experiment carries no claim about physical reality.
+
+## Distinguish observation limits from a physical endpoint (2027-01-01)
+
+Proposed review only. NOT_RUN. Existing priorities, holds and approval requirements remain in force.
+
+Future work outside V12. Extend the finite observable-history test using [vacuum collapse](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md#family-390) and [Newtonian computation](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md#family-391) as separate motivations. Freeze a finite observation map and horizon. Compare two toy histories with the same visible prefix where one continues outside the sensor range and the other terminates in the model.
+
+Acceptance: Require identical verdicts on identical observations. Predeclare a wider sensor or longer horizon that separates the histories, or report non-identifiability. Distinguish an observation cutoff, coordinate failure and actual termination. Finite traces establish neither cosmic censorship failure nor universal computation. Preserve the frozen paper and V12 schedule.
