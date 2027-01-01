@@ -273,3 +273,11 @@ Proposed review only. NOT_RUN. Existing priorities, holds and approval requireme
 Future work outside V12. Extend the finite observable-history test using [vacuum collapse](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md#family-390) and [Newtonian computation](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/CONTENTS.md#family-391) as separate motivations. Freeze a finite observation map and horizon. Compare two toy histories with the same visible prefix where one continues outside the sensor range and the other terminates in the model.
 
 Acceptance: Require identical verdicts on identical observations. Predeclare a wider sensor or longer horizon that separates the histories, or report non-identifiability. Distinguish an observation cutoff, coordinate failure and actual termination. Finite traces establish neither cosmic censorship failure nor universal computation. Preserve the frozen paper and V12 schedule.
+
+## Test whether finite local derivatives identify a remote observable (2027-01-01)
+
+Proposed review only. NOT_RUN. Existing priorities, holds and approval requirements remain in force.
+
+P2 future work outside V12. Extend the fixed observation-map experiment with a finite family of bandlimited signals. For M≥1 compare zero with sin(ωt/M)^M for ω>0. Both have identical derivatives of orders 0 through M−1 at zero, yet differ at t=Mπ/(2ω). These periodic controls are bounded and outside the finite-energy class.
+
+Acceptance: Verify bandwidth by expanding the finite exponential sum. Freeze a common horizon for each pair and a precision budget. Require an ambiguous verdict on the shared local measurements and separation with the declared remote probe. For a finite-energy variant reserve part of the bandwidth for a sinc envelope and check the probe remains nonzero. Preserve the frozen submission. No physical substrate claim.
